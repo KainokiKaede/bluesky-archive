@@ -7,8 +7,60 @@
     "description": "かいのきかえで です。同人サークルUNVALANCE代表/音屋/DTM/東方/LifeHack/UT(OB)/陸路世界一周済/1988",
     "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:6dqwcno63e7jsrgjj3rdcbtm/bafkreihhxqlj4tnkr6zhrexqe2ajfsdev3ouyp2nbp5d7l5tdtwumcpxgu"
   },
-  "updated_at": "2026-11-28T08:05:38Z",
+  "updated_at": "2026-11-29T07:42:37Z",
   "posts": [
+    {
+      "uri": "at://did:plc:6dqwcno63e7jsrgjj3rdcbtm/app.bsky.feed.post/3n3epo72b5s2j",
+      "cid": "bafyreifqizkd2fb7zllrdhrqkxnqcga77oq5wglt2afti6h2sp72sk4rkq",
+      "url": "https://bsky.app/profile/did:plc:6dqwcno63e7jsrgjj3rdcbtm/post/3n3epo72b5s2j",
+      "record": {
+        "$type": "app.bsky.feed.post",
+        "createdAt": "2026-11-28T12:35:10.455Z",
+        "embed": {
+          "$type": "app.bsky.embed.external",
+          "external": {
+            "description": "YouTube video by DaisukeMinamizawa2",
+            "thumb": {
+              "$type": "blob",
+              "ref": {
+                "$link": "bafkreiesgchx4d7wiwd4swdxotovw4xj6ytlpg7g2dixeuj7hwjjwbsdca"
+              },
+              "mimeType": "image/jpeg",
+              "size": 130545
+            },
+            "title": "Try To Wake Up To A Morning (Godiego) / Daisuke Minamizawa - solo guitar sketches",
+            "uri": "https://youtu.be/IrcPBSt05Ww"
+          }
+        },
+        "facets": [
+          {
+            "features": [
+              {
+                "$type": "app.bsky.richtext.facet#link",
+                "uri": "https://youtu.be/IrcPBSt05Ww"
+              }
+            ],
+            "index": {
+              "byteEnd": 20,
+              "byteStart": 0
+            }
+          }
+        ],
+        "langs": [
+          "en"
+        ],
+        "text": "youtu.be/IrcPBSt05Ww"
+      },
+      "embed": {
+        "external": {
+          "uri": "https://youtu.be/IrcPBSt05Ww",
+          "title": "Try To Wake Up To A Morning (Godiego) / Daisuke Minamizawa - solo guitar sketches",
+          "description": "YouTube video by DaisukeMinamizawa2",
+          "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:6dqwcno63e7jsrgjj3rdcbtm/bafkreiesgchx4d7wiwd4swdxotovw4xj6ytlpg7g2dixeuj7hwjjwbsdca"
+        },
+        "$type": "app.bsky.embed.external#view"
+      }
+    },
     {
       "uri": "at://did:plc:6dqwcno63e7jsrgjj3rdcbtm/app.bsky.feed.post/3n3brmrsbo22c",
       "cid": "bafyreifbbhoeh5oyp2cp3ot3ltctwx6evj72f2bobqmeavwxsn3h3dt5gu",
