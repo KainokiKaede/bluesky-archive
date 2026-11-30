@@ -7,8 +7,83 @@
     "description": "かいのきかえで です。同人サークルUNVALANCE代表/音屋/DTM/東方/LifeHack/UT(OB)/陸路世界一周済/1988",
     "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:6dqwcno63e7jsrgjj3rdcbtm/bafkreihhxqlj4tnkr6zhrexqe2ajfsdev3ouyp2nbp5d7l5tdtwumcpxgu"
   },
-  "updated_at": "2026-11-29T07:42:37Z",
+  "updated_at": "2026-11-30T08:44:02Z",
   "posts": [
+    {
+      "uri": "at://did:plc:6dqwcno63e7jsrgjj3rdcbtm/app.bsky.feed.post/3n3hanveid22n",
+      "cid": "bafyreia2egsbsab3xkbgvlfieq74zltugjqjoygorn3kneezq5jsu7c5ii",
+      "url": "https://bsky.app/profile/did:plc:6dqwcno63e7jsrgjj3rdcbtm/post/3n3hanveid22n",
+      "record": {
+        "$type": "app.bsky.feed.post",
+        "createdAt": "2026-11-29T12:44:33.396Z",
+        "langs": [
+          "en"
+        ],
+        "reply": {
+          "parent": {
+            "cid": "bafyreid2ht24uiglmvfxsmvt7k333bp5hle7bagwes47676hejnpm2437e",
+            "uri": "at://did:plc:6dqwcno63e7jsrgjj3rdcbtm/app.bsky.feed.post/3n3haf6wfbk2n"
+          },
+          "root": {
+            "cid": "bafyreid2ht24uiglmvfxsmvt7k333bp5hle7bagwes47676hejnpm2437e",
+            "uri": "at://did:plc:6dqwcno63e7jsrgjj3rdcbtm/app.bsky.feed.post/3n3haf6wfbk2n"
+          }
+        },
+        "text": "EP1-8+Confession を2-4クールにまとめられたらそれは「万人におすすめできる理想のうみねこ」になる可能性があるので期待。"
+      }
+    },
+    {
+      "uri": "at://did:plc:6dqwcno63e7jsrgjj3rdcbtm/app.bsky.feed.post/3n3haf6wfbk2n",
+      "cid": "bafyreid2ht24uiglmvfxsmvt7k333bp5hle7bagwes47676hejnpm2437e",
+      "url": "https://bsky.app/profile/did:plc:6dqwcno63e7jsrgjj3rdcbtm/post/3n3haf6wfbk2n",
+      "record": {
+        "$type": "app.bsky.feed.post",
+        "createdAt": "2026-11-29T12:39:41.422Z",
+        "embed": {
+          "$type": "app.bsky.embed.external",
+          "external": {
+            "description": "【特報】\n\n「うみねこのなく頃に」\n新作アニメーション　制作決定！\n🦋🌹今後の続報をお待ちください🌹🦋\n\n#うみねこファンミ\n#うみねこのなく頃に\n#ベアトリーチェ生誕祭\n#ベアトリーチェ生誕祭2026",
+            "thumb": {
+              "$type": "blob",
+              "ref": {
+                "$link": "bafkreibquhjoaxopagxeiigpownrano2jsfxm3z7bpm4lkdtuj3eh5nyzm"
+              },
+              "mimeType": "image/jpeg",
+              "size": 665581
+            },
+            "title": "竜騎士07 / 07th Expansion (@07th_official) on X",
+            "uri": "https://x.com/07th_official/status/2126986366311616909"
+          }
+        },
+        "facets": [
+          {
+            "features": [
+              {
+                "$type": "app.bsky.richtext.facet#link",
+                "uri": "https://x.com/07th_official/status/2126986366311616909"
+              }
+            ],
+            "index": {
+              "byteEnd": 206,
+              "byteStart": 185
+            }
+          }
+        ],
+        "langs": [
+          "en"
+        ],
+        "text": "ファッ！？ 喜ばしいことだが、しかしこの書き方、EP5-8じゃなさそうだな……。EP1-8の話を単純化して2クールでフルリメイクとか……？\n\nx.com/07th_officia..."
+      },
+      "embed": {
+        "external": {
+          "uri": "https://x.com/07th_official/status/2126986366311616909",
+          "title": "竜騎士07 / 07th Expansion (@07th_official) on X",
+          "description": "【特報】\n\n「うみねこのなく頃に」\n新作アニメーション　制作決定！\n🦋🌹今後の続報をお待ちください🌹🦋\n\n#うみねこファンミ\n#うみねこのなく頃に\n#ベアトリーチェ生誕祭\n#ベアトリーチェ生誕祭2026",
+          "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:6dqwcno63e7jsrgjj3rdcbtm/bafkreibquhjoaxopagxeiigpownrano2jsfxm3z7bpm4lkdtuj3eh5nyzm"
+        },
+        "$type": "app.bsky.embed.external#view"
+      }
+    },
     {
       "uri": "at://did:plc:6dqwcno63e7jsrgjj3rdcbtm/app.bsky.feed.post/3n3epo72b5s2j",
       "cid": "bafyreifqizkd2fb7zllrdhrqkxnqcga77oq5wglt2afti6h2sp72sk4rkq",
