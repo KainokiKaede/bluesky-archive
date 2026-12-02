@@ -7,8 +7,21 @@
     "description": "かいのきかえで です。同人サークルUNVALANCE代表/音屋/DTM/東方/LifeHack/UT(OB)/陸路世界一周済/1988",
     "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:6dqwcno63e7jsrgjj3rdcbtm/bafkreihhxqlj4tnkr6zhrexqe2ajfsdev3ouyp2nbp5d7l5tdtwumcpxgu"
   },
-  "updated_at": "2026-12-01T16:16:49Z",
+  "updated_at": "2026-12-02T21:44:02Z",
   "posts": [
+    {
+      "uri": "at://did:plc:6dqwcno63e7jsrgjj3rdcbtm/app.bsky.feed.post/3n3oqjlvg2c2z",
+      "cid": "bafyreibwtw3imlsmef7osz3kbpopb5k445xodqvfgiaqstxuckpim6eugi",
+      "url": "https://bsky.app/profile/did:plc:6dqwcno63e7jsrgjj3rdcbtm/post/3n3oqjlvg2c2z",
+      "record": {
+        "$type": "app.bsky.feed.post",
+        "createdAt": "2026-12-02T12:17:07.280Z",
+        "langs": [
+          "en"
+        ],
+        "text": "ガンギマリで生きていたら朝食昼食を食いそこねた。"
+      }
+    },
     {
       "uri": "at://did:plc:6dqwcno63e7jsrgjj3rdcbtm/app.bsky.feed.post/3n3k3k4p4uc2n",
       "cid": "bafyreie2mqs5vtrx7mantenqpz4ca4hkie5wdrx6mmkomi3jxrobsoghgy",
