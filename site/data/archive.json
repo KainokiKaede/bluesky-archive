@@ -7,8 +7,35 @@
     "description": "かいのきかえで です。同人サークルUNVALANCE代表/音屋/DTM/東方/LifeHack/UT(OB)/陸路世界一周済/1988",
     "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:6dqwcno63e7jsrgjj3rdcbtm/bafkreihhxqlj4tnkr6zhrexqe2ajfsdev3ouyp2nbp5d7l5tdtwumcpxgu"
   },
-  "updated_at": "2026-12-02T21:44:02Z",
+  "updated_at": "2026-12-04T01:14:25Z",
   "posts": [
+    {
+      "uri": "at://did:plc:6dqwcno63e7jsrgjj3rdcbtm/app.bsky.feed.post/3n3qomgw7wc27",
+      "cid": "bafyreic43ttesg6b3rkfkxtazz7fpozfmksngvz5gg3otmwswcdj5twgn4",
+      "url": "https://bsky.app/profile/did:plc:6dqwcno63e7jsrgjj3rdcbtm/post/3n3qomgw7wc27",
+      "record": {
+        "$type": "app.bsky.feed.post",
+        "createdAt": "2026-12-03T06:48:14.724Z",
+        "facets": [
+          {
+            "features": [
+              {
+                "$type": "app.bsky.richtext.facet#tag",
+                "tag": "PonPonPain"
+              }
+            ],
+            "index": {
+              "byteEnd": 18,
+              "byteStart": 7
+            }
+          }
+        ],
+        "langs": [
+          "en"
+        ],
+        "text": "急な #PonPonPain"
+      }
+    },
     {
       "uri": "at://did:plc:6dqwcno63e7jsrgjj3rdcbtm/app.bsky.feed.post/3n3oqjlvg2c2z",
       "cid": "bafyreibwtw3imlsmef7osz3kbpopb5k445xodqvfgiaqstxuckpim6eugi",
