@@ -7,8 +7,83 @@
     "description": "かいのきかえで です。同人サークルUNVALANCE代表/音屋/DTM/東方/LifeHack/UT(OB)/陸路世界一周済/1988",
     "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:6dqwcno63e7jsrgjj3rdcbtm/bafkreihhxqlj4tnkr6zhrexqe2ajfsdev3ouyp2nbp5d7l5tdtwumcpxgu"
   },
-  "updated_at": "2026-12-04T01:14:25Z",
+  "updated_at": "2026-12-05T08:03:47Z",
   "posts": [
+    {
+      "uri": "at://did:plc:6dqwcno63e7jsrgjj3rdcbtm/app.bsky.feed.post/3n3trcyemss2t",
+      "cid": "bafyreiclb6cgnjggi7ezwy2azsx2akmwimpa7fcnf5uhiymkktf3pnd6uq",
+      "url": "https://bsky.app/profile/did:plc:6dqwcno63e7jsrgjj3rdcbtm/post/3n3trcyemss2t",
+      "record": {
+        "$type": "app.bsky.feed.post",
+        "createdAt": "2026-12-04T12:14:37.919Z",
+        "langs": [
+          "ja"
+        ],
+        "text": "秋葉原のビックカメラ、ボタン電池の回収してないのか……。ヨドバシカメラで回収してくれて事なきを得た。"
+      }
+    },
+    {
+      "uri": "at://did:plc:6dqwcno63e7jsrgjj3rdcbtm/app.bsky.feed.post/3n3trbd6rtc2t",
+      "cid": "bafyreigk7xfxgegxwoexz25eanpzc33hs7mmaskzoyr5slj3hoc73l3yym",
+      "url": "https://bsky.app/profile/did:plc:6dqwcno63e7jsrgjj3rdcbtm/post/3n3trbd6rtc2t",
+      "record": {
+        "$type": "app.bsky.feed.post",
+        "createdAt": "2026-12-04T12:13:42.153Z",
+        "embed": {
+          "$type": "app.bsky.embed.external",
+          "external": {
+            "description": "YouTube video by Godiego - Topic",
+            "thumb": {
+              "$type": "blob",
+              "ref": {
+                "$link": "bafkreiaz2bqwp5qlfn46sllrhzqwenzr5ejrgvwquzzolzrh5sjga2l6ru"
+              },
+              "mimeType": "image/jpeg",
+              "size": 85043
+            },
+            "title": "はるかな旅へ",
+            "uri": "https://www.youtube.com/watch?v=6eOhIBxXaTE"
+          }
+        },
+        "facets": [
+          {
+            "features": [
+              {
+                "$type": "app.bsky.richtext.facet#link",
+                "uri": "https://www.youtube.com/watch?v=6eOhIBxXaTE"
+              }
+            ],
+            "index": {
+              "byteEnd": 644,
+              "byteStart": 613
+            }
+          }
+        ],
+        "langs": [
+          "ja"
+        ],
+        "reply": {
+          "parent": {
+            "cid": "bafyreiai6w3nojomq4oh3khjvzfjwr2iidemyry5k4im7uamwvq5tnq7du",
+            "uri": "at://did:plc:ozqu5dgl4ho6stqvwfqcskx3/app.bsky.feed.post/3n3sod2uuzc2a"
+          },
+          "root": {
+            "cid": "bafyreie2mqs5vtrx7mantenqpz4ca4hkie5wdrx6mmkomi3jxrobsoghgy",
+            "uri": "at://did:plc:6dqwcno63e7jsrgjj3rdcbtm/app.bsky.feed.post/3n3k3k4p4uc2n"
+          }
+        },
+        "text": "2024年の年末にライブに行ったけどたいへん良かった。40年前の曲とかでもいま歌われるのを聴くとメッセージに変化が感じられるし、おっしゃるように年齢を重ねてなお残る強さも伝わってきて、自分もまだいけるかもしれないという思いが惹起された。\n\n特にこの曲が個人的にきたね。70歳過ぎて「ここからどこに行こうか？」と歌われると胸に迫るものがあった。実際に彼らはそれ以降もカトマンズで46年ぶりにライブをやったりしてるからなおさら。\nwww.youtube.com/watch?v=6eOh..."
+      },
+      "embed": {
+        "external": {
+          "uri": "https://www.youtube.com/watch?v=6eOhIBxXaTE",
+          "title": "はるかな旅へ",
+          "description": "YouTube video by Godiego - Topic",
+          "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:6dqwcno63e7jsrgjj3rdcbtm/bafkreiaz2bqwp5qlfn46sllrhzqwenzr5ejrgvwquzzolzrh5sjga2l6ru"
+        },
+        "$type": "app.bsky.embed.external#view"
+      }
+    },
     {
       "uri": "at://did:plc:6dqwcno63e7jsrgjj3rdcbtm/app.bsky.feed.post/3n3qomgw7wc27",
       "cid": "bafyreic43ttesg6b3rkfkxtazz7fpozfmksngvz5gg3otmwswcdj5twgn4",
