@@ -7,8 +7,91 @@
     "description": "かいのきかえで です。同人サークルUNVALANCE代表/音屋/DTM/東方/LifeHack/UT(OB)/陸路世界一周済/1988",
     "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:6dqwcno63e7jsrgjj3rdcbtm/bafkreihhxqlj4tnkr6zhrexqe2ajfsdev3ouyp2nbp5d7l5tdtwumcpxgu"
   },
-  "updated_at": "2026-12-06T07:50:52Z",
+  "updated_at": "2026-12-07T08:36:35Z",
   "posts": [
+    {
+      "uri": "at://did:plc:6dqwcno63e7jsrgjj3rdcbtm/app.bsky.feed.post/3n42gacz53k2a",
+      "cid": "bafyreidercrpiyfra4fjxuql5qfubd34skacb3tvva2n4gzqzrzqp4ivyy",
+      "url": "https://bsky.app/profile/did:plc:6dqwcno63e7jsrgjj3rdcbtm/post/3n42gacz53k2a",
+      "record": {
+        "$type": "app.bsky.feed.post",
+        "createdAt": "2026-12-07T03:44:55.422Z",
+        "langs": [
+          "ja"
+        ],
+        "text": "ねむいにゃ"
+      }
+    },
+    {
+      "uri": "at://did:plc:6dqwcno63e7jsrgjj3rdcbtm/app.bsky.feed.post/3n3ydu5vmak26",
+      "cid": "bafyreialwcabtwetdpfkak2fsvhvlla4j7exzeseyjloorkk5kvls4jlku",
+      "url": "https://bsky.app/profile/did:plc:6dqwcno63e7jsrgjj3rdcbtm/post/3n3ydu5vmak26",
+      "record": {
+        "$type": "app.bsky.feed.post",
+        "createdAt": "2026-12-06T07:57:00.449Z",
+        "embed": {
+          "$type": "app.bsky.embed.images",
+          "images": [
+            {
+              "alt": "",
+              "aspectRatio": {
+                "height": 4000,
+                "width": 3000
+              },
+              "image": {
+                "$type": "blob",
+                "ref": {
+                  "$link": "bafkreigi2rvgg42hokea4ziindu4aodyj6wtnsfcor5rxhz2wilrwn5ux4"
+                },
+                "mimeType": "image/jpeg",
+                "size": 1917670
+              }
+            }
+          ]
+        },
+        "langs": [
+          "en"
+        ],
+        "reply": {
+          "parent": {
+            "cid": "bafyreice2cyfoguqaw4rdvfxfimmy3t7gb7l6qinmazojvb7ygtlhj4doa",
+            "uri": "at://did:plc:gt5rnxyhp4rs2mni4wy3st74/app.bsky.feed.post/3n3ydsur2ec2j"
+          },
+          "root": {
+            "cid": "bafyreifxf5nfoktnlspch4knmbnsf47w2ikrmd2dqzwuh7nxa74o43xu4a",
+            "uri": "at://did:plc:6dqwcno63e7jsrgjj3rdcbtm/app.bsky.feed.post/3n3ydruz6kc26"
+          }
+        },
+        "text": ""
+      },
+      "embed": {
+        "images": [
+          {
+            "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:6dqwcno63e7jsrgjj3rdcbtm/bafkreigi2rvgg42hokea4ziindu4aodyj6wtnsfcor5rxhz2wilrwn5ux4",
+            "fullsize": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:6dqwcno63e7jsrgjj3rdcbtm/bafkreigi2rvgg42hokea4ziindu4aodyj6wtnsfcor5rxhz2wilrwn5ux4",
+            "alt": "",
+            "aspectRatio": {
+              "height": 4000,
+              "width": 3000
+            }
+          }
+        ],
+        "$type": "app.bsky.embed.images#view"
+      }
+    },
+    {
+      "uri": "at://did:plc:6dqwcno63e7jsrgjj3rdcbtm/app.bsky.feed.post/3n3ydruz6kc26",
+      "cid": "bafyreifxf5nfoktnlspch4knmbnsf47w2ikrmd2dqzwuh7nxa74o43xu4a",
+      "url": "https://bsky.app/profile/did:plc:6dqwcno63e7jsrgjj3rdcbtm/post/3n3ydruz6kc26",
+      "record": {
+        "$type": "app.bsky.feed.post",
+        "createdAt": "2026-12-06T07:55:44.018Z",
+        "langs": [
+          "en"
+        ],
+        "text": "秋葉原 atre の成城石井なくなるのか……。"
+      }
+    },
     {
       "uri": "at://did:plc:6dqwcno63e7jsrgjj3rdcbtm/app.bsky.feed.post/3n3trcyemss2t",
       "cid": "bafyreiclb6cgnjggi7ezwy2azsx2akmwimpa7fcnf5uhiymkktf3pnd6uq",
