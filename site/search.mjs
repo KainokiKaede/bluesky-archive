@@ -19,12 +19,17 @@ export function route(values = {}) {
   return "#" + params.toString();
 }
 
+function searchPattern(query, flags = "iu") {
+  // Escape regex syntax so the query stays a literal substring. Match against
+  // the original text to preserve Unicode offsets and capitalization.
+  return new RegExp(query.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"), flags);
+}
+
 export function selectPosts(posts, { q = "", month = "", day = "", post = "", kind = "all", order = "newest" } = {}) {
-  // Literal substring matching: no tokenizer, word boundaries, regex, or network.
-  // Case-sensitive by design, so matching and highlighting use identical offsets.
+  const pattern = q ? searchPattern(q) : null;
   const selected = posts.filter(p => {
     const date = jstDay(p.record.createdAt);
-    return (!q || p.record.text.includes(q)) && (!month || date.startsWith(month)) &&
+    return (!pattern || pattern.test(p.record.text)) && (!month || date.startsWith(month)) &&
       (!day || date === day) && (!post || postKey(p) === post) &&
       (kind === "all" || (kind === "replies" ? Boolean(p.record.reply) : !p.record.reply));
   });
@@ -35,11 +40,12 @@ export function selectPosts(posts, { q = "", month = "", day = "", post = "", ki
 export function highlightParts(text, query) {
   if (!query) return [{ text, match: false }];
   const parts = [];
-  let start = 0, index;
-  while ((index = text.indexOf(query, start)) !== -1) {
+  let start = 0;
+  for (const match of text.matchAll(searchPattern(query, "giu"))) {
+    const index = match.index;
     if (index > start) parts.push({ text: text.slice(start, index), match: false });
-    parts.push({ text: text.slice(index, index + query.length), match: true });
-    start = index + query.length;
+    parts.push({ text: match[0], match: true });
+    start = index + match[0].length;
   }
   if (start < text.length) parts.push({ text: text.slice(start), match: false });
   return parts;

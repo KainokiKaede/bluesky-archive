@@ -39,7 +39,41 @@ test("highlights preserve original Unicode, repeated matches and literal punctua
     assert.equal(parts.map(p => p.text).join(""), text);
     assert.equal(parts.filter(p => p.match).length, count);
   }
-  assert.equal(selectPosts([post("x", "Test", "2026-01-01T00:00:00Z")], { q: "test" }).length, 0);
+});
+test("search ignores letter case in English and mixed Japanese text", () => {
+  const examples = ["Test", "TEST", "test", "検索TeStです", "Testing", "unrelated"];
+  const collection = examples.map((text, i) => post(String(i), text, "2026-01-01T00:00:00Z"));
+  for (const q of ["test", "TEST", "TeSt"]) {
+    assert.equal(selectPosts(collection, { q }).length, 5);
+  }
+  assert.equal(selectPosts(collection, { q: "検索test" }).length, 1);
+});
+test("case-insensitive highlights preserve exact spelling and Unicode positions", () => {
+  const examples = [
+    ["İ 🦋 Test TEST test 検索TeSt", "test", ["Test", "TEST", "test", "TeSt"]],
+    ["CAFÉ café", "café", ["CAFÉ", "café"]],
+    ["Σ σ ς", "σ", ["Σ", "σ", "ς"]],
+    ["𐐀𐐨", "𐐨", ["𐐀", "𐐨"]],
+    ["検索TEST と 検索test", "検索test", ["検索TEST", "検索test"]],
+  ];
+  for (const [text, q, expected] of examples) {
+    const parts = highlightParts(text, q);
+    assert.equal(parts.map(p => p.text).join(""), text);
+    assert.deepEqual(parts.filter(p => p.match).map(p => p.text), expected);
+    assert.equal(selectPosts([post("x", text, "2026-01-01T00:00:00Z")], { q }).length, 1);
+  }
+});
+test("case-insensitive queries treat all regex punctuation as literal text", () => {
+  const queries = ["A+B", "[TEST]", "(TEST)", "A.B", "A*B", "A?B", "^TEST$", "A|B", "{TEST}", "A\\B", "${TEST}", "A/B", " "];
+  for (const q of queries) {
+    const lower = q.toLowerCase();
+    const text = `日本語🦋:${lower};${q}`;
+    const parts = highlightParts(text, lower);
+    assert.equal(parts.map(p => p.text).join(""), text);
+    assert.deepEqual(parts.filter(p => p.match).map(p => p.text), [lower, q]);
+    assert.equal(selectPosts([post("x", text, "2026-01-01T00:00:00Z")], { q }).length, 1);
+  }
+  assert.equal(selectPosts([post("x", "unrelated text", "2026-01-01T00:00:00Z")], { q: ".*" }).length, 0);
 });
 test("unsafe URLs are rejected and routes round-trip Japanese text", () => {
   for (const url of ["javascript:alert(1)", "data:text/html,bad", "/relative", undefined, "file:///tmp/test"]) assert.equal(safeURL(url), null);

@@ -4,7 +4,7 @@ A small, Twilog-like archive for **one public Bluesky account**:
 
 **Bluesky public API → GitHub Actions → JSON in Git → GitHub Pages**
 
-Vanilla HTML/CSS/JavaScript, one Python script, no database, no package installation, no Bluesky credentials. It includes replies, excludes reposts (including self-reposts), and shows every date in Japan Standard Time. Japanese full-text search runs entirely in your browser, with literal substring matching and highlighted results. Search `検索テスト` to find every archived post containing those exact characters.
+Vanilla HTML/CSS/JavaScript, one Python script, no database, no package installation, no Bluesky credentials. It includes replies, excludes reposts (including self-reposts), and shows every date in Japan Standard Time. Japanese full-text search runs entirely in your browser, with case-insensitive literal substring matching and highlighted results. Search `検索テスト` to find every archived post containing those exact characters. Searching `test` also finds `Test`, `TEST`, and `TeSt`.
 
 ## Set it up, step by step
 
@@ -98,7 +98,7 @@ After the run succeeds:
 - Run the workflow once more. Posts should remain unique. The last successful sync time updates even when no new posts were found.
 - Check the fetch log for **Mode: incremental update** and **Reached a page of previously archived posts** (or the end of the feed). A typical unchanged archive needs one feed request; a small batch of new posts usually needs two. Each run also makes one profile request. More pages are needed for large gaps or feeds dominated by reposts.
 
-A new search covers **the whole archive**, even if you were viewing one month. Matching is literal and case-sensitive; it does not stem words, ignore spaces, or normalize character width. The searched content is your post text, not image alt text, linked articles, or quoted authors' text. **Show more posts** reveals additional results, 50 at a time; search always checks all loaded posts.
+A new search covers **the whole archive**, even if you were viewing one month. Matching is literal and case-insensitive: `test`, `Test`, and `TEST` match equally, while highlights preserve the post's original spelling. Japanese substring matching works as before. Search does not stem words, ignore spaces, or normalize character width, and punctuation such as `+` or `.` is matched literally. The searched content is your post text, not image alt text, linked articles, or quoted authors' text. **Show more posts** reveals additional results, 50 at a time; search always checks all loaded posts.
 
 ### 7. Confirm the daily schedule works
 
@@ -135,15 +135,15 @@ Open **Actions → the failed run → the red job → the red step** to read the
 | Configure Pages / deployment fails | Set Pages Source to **GitHub Actions**; verify the repository is public. Check the `github-pages` environment permits the default branch. The archive may already be committed even though deployment failed; run again after fixing settings. |
 | Website gives 404 | Confirm both jobs succeeded, use the exact URL in Settings → Pages, include the repository path, and wait a few minutes. |
 | Site says archive could not be loaded | Reload; check `site/data/archive.json` exists and is valid JSON. Do not open `index.html` with `file://`; use the local server below. |
-| No search results | Try a shorter exact phrase with matching case/spacing. Confirm the post text exists in the JSON and the latest sync succeeded. Choose All posts to clear filters. |
+| No search results | Try a shorter phrase with matching spacing; letter case does not matter. Confirm the post text exists in the JSON and the latest sync succeeded. Choose All posts to clear filters. |
 | Posts are missing | Run again after API indexing catches up. If an older post is still missing, manually run with **Re-scan all available history** checked to search beyond the incremental boundary. Deleted, restricted, or API-unavailable posts cannot be imported. Reposts are intentionally excluded. |
 | Archive JSON is corrupt | Use the file's GitHub **History** to recover a valid previous version. The updater refuses to replace an invalid archive automatically. Do not erase your only backup. |
 | Schedule stopped | Check for an enable-workflow notice and confirm the workflow is on the default branch. See step 7. |
 | Import exceeds the 60-minute job timeout | Raise `timeout-minutes` for the update job and retry, or run locally and commit the result. Very large archives may eventually need a sharded format. Partial imports are never committed. |
 
-## Apply this update to an existing archive
+## Apply updates to an existing archive
 
-Replace these four files in your GitHub repository: `scripts/update_archive.py`, `.github/workflows/archive.yml`, `tests/test_update_archive.py`, and `README.md`. You can use the GitHub web file editor. Keep your existing `config.json` and `site/data/archive.json`; do not replace the live archive with the empty starter JSON. The existing JSON format works without migration or another full import. Commit the changes and check the new workflow run for **Mode: incremental update**. The existing daily schedule continues unchanged.
+Replace only the files included in your update bundle, preserving their paths in your GitHub repository. You can use the GitHub web file editor or upload the extracted files. Keep your existing `config.json` and `site/data/archive.json`; do not replace the live archive with the empty starter JSON. The existing JSON format works without migration or another full import. Commit the changes and wait for the new workflow run to succeed. For a search update, reload the published site and try `test` against posts containing `Test` or `TEST`. The existing daily schedule continues unchanged.
 
 ## How it works and what is preserved
 
@@ -155,7 +155,7 @@ Replace these four files in your GitHub repository: `scripts/update_archive.py`,
 - All pages required by the selected mode must succeed before any save. Network errors, malformed records, repeated cursors, account mismatches, and corrupt existing JSON abort the update. A temporary file is flushed and atomically replaces the archive only when complete. Failed runs leave both posts and the last successful sync time unchanged; the next attempt starts from the newest page again. The workflow commits and publishes only after success, serializes its runs, and never force-pushes.
 - **Previously archived posts are retained even if later deleted or unavailable on Bluesky.** Posts deleted before the first import cannot be recovered. This is an archive, not a deletion mirror. To remove a post, delete it from Bluesky and remove its entry from the JSON; prior copies may still exist in Git history. Disable the workflow first if you need to stop collection.
 - Image/video bytes and linked web pages are **not downloaded**. Image URLs, original blobs and useful metadata are preserved; image previews depend on the remote host remaining available. Videos link to Bluesky. Export the JSON or clone the repository for a portable copy of the text archive.
-- The site downloads one JSON file and searches it locally with JavaScript `includes`. No external search service, analytics, framework, fonts, or build system are needed. Text and highlights are created using DOM text nodes, and media/link URLs are limited to HTTP(S). The complete JSON must fit browser memory; for very large archives, initial loading/search will become slower and GitHub's file/site limits will apply.
+- The site downloads one JSON file and searches it locally using escaped literal patterns with Unicode-aware case-insensitive matching. Search and highlighting use the same matching rules and preserve the original post text. No external search service, analytics, framework, fonts, or build system are needed. Text and highlights are created using DOM text nodes, and media/link URLs are limited to HTTP(S). The complete JSON must fit browser memory; for very large archives, initial loading/search will become slower and GitHub's file/site limits will apply.
 
 ## Optional: run and preview locally
 
