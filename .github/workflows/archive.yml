@@ -5,6 +5,12 @@ on:
     # 00:23 UTC = 09:23 Japan Standard Time, daily (may run late).
     - cron: '23 0 * * *'
   workflow_dispatch:
+    inputs:
+      full_refresh:
+        description: 'Re-scan all available history (normally leave unchecked)'
+        type: boolean
+        required: false
+        default: false
   push:
     paths:
       - 'config.json'
@@ -42,8 +48,15 @@ jobs:
           python -m unittest discover -s tests -v
           node --test tests/search.test.mjs
           node --check site/app.mjs
-      - name: Fetch all available posts and merge safely
-        run: python scripts/update_archive.py
+      - name: Fetch new posts and merge safely
+        env:
+          FULL_REFRESH: ${{ inputs.full_refresh == true && 'true' || 'false' }}
+        run: |
+          if [ "$FULL_REFRESH" = "true" ]; then
+            python scripts/update_archive.py --full-refresh
+          else
+            python scripts/update_archive.py
+          fi
       - name: Commit archive to the repository
         run: |
           git config user.name 'github-actions[bot]'
@@ -54,9 +67,9 @@ jobs:
             git push
           fi
       - name: Configure Pages
-        uses: actions/configure-pages@v5
+        uses: actions/configure-pages@v6
       - name: Upload static site
-        uses: actions/upload-pages-artifact@v4
+        uses: actions/upload-pages-artifact@v5
         with:
           path: site
 
@@ -73,4 +86,4 @@ jobs:
     steps:
       - name: Publish to GitHub Pages
         id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
