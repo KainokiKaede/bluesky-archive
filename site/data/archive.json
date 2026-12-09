@@ -7,8 +7,21 @@
     "description": "かいのきかえで です。同人サークルUNVALANCE代表/音屋/DTM/東方/LifeHack/UT(OB)/陸路世界一周済/1988",
     "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:6dqwcno63e7jsrgjj3rdcbtm/bafkreihhxqlj4tnkr6zhrexqe2ajfsdev3ouyp2nbp5d7l5tdtwumcpxgu"
   },
-  "updated_at": "2026-12-09T01:05:53Z",
+  "updated_at": "2026-12-09T11:42:48Z",
   "posts": [
+    {
+      "uri": "at://did:plc:6dqwcno63e7jsrgjj3rdcbtm/app.bsky.feed.post/3n477gw4xk22b",
+      "cid": "bafyreiezevlam24ilmykr62d23mtimx3xryzcrs5d2baftrmv7hholkavi",
+      "url": "https://bsky.app/profile/did:plc:6dqwcno63e7jsrgjj3rdcbtm/post/3n477gw4xk22b",
+      "record": {
+        "$type": "app.bsky.feed.post",
+        "createdAt": "2026-12-09T01:26:39.293Z",
+        "langs": [
+          "en"
+        ],
+        "text": "明日UDXリニューアルオープンか。"
+      }
+    },
     {
       "uri": "at://did:plc:6dqwcno63e7jsrgjj3rdcbtm/app.bsky.feed.post/3n42gacz53k2a",
       "cid": "bafyreidercrpiyfra4fjxuql5qfubd34skacb3tvva2n4gzqzrzqp4ivyy",
