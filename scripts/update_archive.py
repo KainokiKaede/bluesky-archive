@@ -125,7 +125,7 @@ def load_archive(path):
     return archive
 
 
-def collect(archive, handle, *, get=api_get, sleep=time.sleep):
+def collect(archive, handle, *, full_refresh=False, get=api_get, sleep=time.sleep):
     profile = get("app.bsky.actor.getProfile", {"actor": handle})
     did = profile.get("did")
     if not isinstance(did, str) or not did.startswith("did:") or not isinstance(profile.get("handle"), str):
@@ -133,7 +133,12 @@ def collect(archive, handle, *, get=api_get, sleep=time.sleep):
     if archive["account"] and archive["account"]["did"] != did:
         raise ArchiveError("This handle resolves to a different account. Use a separate repository for a different account.")
     merged = {post["uri"]: post for post in archive["posts"]}
+    # Only posts present BEFORE this run can establish the stopping boundary.
+    # Duplicates of newly fetched posts on subsequent pages must not stop us.
+    known_uris = set(merged)
+    incremental = bool(known_uris) and not full_refresh
     previous_count = len(merged)
+    print("Mode: incremental update." if incremental else "Mode: full historical import/refresh.")
     cursor = None
     seen_cursors = set()
     page_number = 0
@@ -144,6 +149,8 @@ def collect(archive, handle, *, get=api_get, sleep=time.sleep):
         page = get("app.bsky.feed.getAuthorFeed", params)
         if not isinstance(page.get("feed"), list):
             raise ArchiveError("API page is missing its feed; aborting the entire update.")
+        page_has_own_posts = False
+        page_has_new_posts = False
         for item in page["feed"]:
             if not isinstance(item, dict):
                 raise ArchiveError("Invalid feed entry.")
@@ -156,6 +163,13 @@ def collect(archive, handle, *, get=api_get, sleep=time.sleep):
             if view["author"].get("did") != did:
                 continue  # Never archive someone else's posts.
             match = validate_post(view, did)
+            # Pins are disabled in the request. If the API nevertheless returns
+            # one, save it but never use its out-of-order position as a boundary.
+            is_pin = isinstance(reason, dict) and reason.get("$type") == "app.bsky.feed.defs#reasonPin"
+            if not is_pin:
+                page_has_own_posts = True
+                if view["uri"] not in known_uris:
+                    page_has_new_posts = True
             saved = {
                 "uri": view["uri"], "cid": view["cid"],
                 "url": f"https://bsky.app/profile/{quote(did, safe=':')}/post/{quote(match[2], safe='')}",
@@ -171,10 +185,15 @@ def collect(archive, handle, *, get=api_get, sleep=time.sleep):
         page_number += 1
         print(f"Fetched page {page_number}; {len(merged)} unique archived posts.")
         cursor = page.get("cursor")
+        if cursor is not None and cursor != "" and (not isinstance(cursor, str) or cursor in seen_cursors):
+            raise ArchiveError("API returned an invalid or repeated cursor; aborting the entire update.")
+        # Finish the whole page, including replies and any unseen posts after
+        # known ones. Empty/repost-only pages cannot establish a boundary.
+        if incremental and page_has_own_posts and not page_has_new_posts:
+            print("Reached a page of previously archived posts; stopping pagination.")
+            break
         if cursor is None or cursor == "":
             break
-        if not isinstance(cursor, str) or cursor in seen_cursors:
-            raise ArchiveError("API returned an invalid or repeated cursor; aborting the entire update.")
         seen_cursors.add(cursor)
         sleep(0.15)
     result = {
@@ -204,7 +223,7 @@ def atomic_save(path, archive):
             temporary.unlink(missing_ok=True)
 
 
-def update(config_path, archive_path, *, dry_run=False, get=api_get, sleep=time.sleep):
+def update(config_path, archive_path, *, dry_run=False, full_refresh=False, get=api_get, sleep=time.sleep):
     config = json.loads(config_path.read_text(encoding="utf-8"))
     handle = config.get("handle", "") if isinstance(config, dict) else ""
     if not isinstance(handle, str):
@@ -212,7 +231,7 @@ def update(config_path, archive_path, *, dry_run=False, get=api_get, sleep=time.
     handle = handle.strip().removeprefix("@")
     if not handle or "YOUR_HANDLE" in handle or "/" in handle or any(c.isspace() for c in handle):
         raise ArchiveError("Edit config.json: replace YOUR_HANDLE.bsky.social with your Bluesky handle (no profile URL).")
-    archive = collect(load_archive(archive_path), handle, get=get, sleep=sleep)
+    archive = collect(load_archive(archive_path), handle, full_refresh=full_refresh, get=get, sleep=sleep)
     if not dry_run:
         atomic_save(archive_path, archive)
     return archive
@@ -222,10 +241,11 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--config", type=Path, default=ROOT / "config.json")
     parser.add_argument("--output", type=Path, default=ROOT / "site/data/archive.json")
-    parser.add_argument("--dry-run", action="store_true", help="Fetch and validate everything without saving.")
+    parser.add_argument("--dry-run", action="store_true", help="Fetch and validate the selected update without saving.")
+    parser.add_argument("--full-refresh", action="store_true", help="Scan all available history instead of stopping at previously archived posts.")
     args = parser.parse_args()
     try:
-        update(args.config, args.output, dry_run=args.dry_run)
+        update(args.config, args.output, dry_run=args.dry_run, full_refresh=args.full_refresh)
     except (ArchiveError, OSError, ValueError) as exc:
         print(f"Update failed: {exc}\nThe previous archive was not replaced.", file=sys.stderr)
         return 1
