@@ -76,16 +76,18 @@ This project publishes the `site/` folder. It does not use branch-based Pages pu
 1. Open the repository's **Actions** tab.
 2. If GitHub displays an enable-workflows notice, enable workflows.
 3. Select **Update and publish archive** on the left.
-4. Click **Run workflow**, choose the **default branch** (usually `main`), then click the green **Run workflow** button.
+4. Click **Run workflow**, choose the **default branch** (usually `main`), leave **Re-scan all available history** unchecked, then click the green **Run workflow** button.
 5. Open the new run. Wait until both **update** and **deploy** have green check marks. Large histories take longer.
 
-The first run follows the API's pagination until there is no next cursor. It imports all posts the public author-feed API makes available, including replies. The **Fetch all available posts and merge safely** step reports page counts and the number of unique posts. The result is committed to `site/data/archive.json`, then published.
+The first run follows the API's pagination until there is no next cursor. It imports all posts the public author-feed API makes available, including replies. The **Fetch new posts and merge safely** step reports the mode, page counts, and number of unique posts. The result is committed to `site/data/archive.json`, then published.
 
-There is no special import switch. Initial import, manual updates, and daily updates use the same safe process. Re-running does not duplicate posts.
+An empty archive is imported in full automatically. Once posts are archived, daily and manual updates use **incremental fetching**: they start with the newest page and stop after a whole page whose own-account posts were all already archived before the run. The entire page is processed so an unfamiliar post or reply after a known one is still added. Reposts, pins, and empty pages do not establish the stopping boundary. Re-running does not duplicate posts.
+
+For an occasional full history repair or metadata refresh, select **Re-scan all available history** when starting a manual run. This continues to the end of pagination and merges with your existing archive. An older post that appears late in the API, beyond the incremental stopping boundary, requires a full refresh to recover. There is no automatic recurring full scan.
 
 ### 6. Manually test an update and search
 
-Optionally publish a Bluesky post containing `検索テスト`. Allow a little time for Bluesky's public API to index it. Run **Update and publish archive → Run workflow** again.
+Optionally publish a Bluesky post containing `検索テスト`. Allow a little time for Bluesky's public API to index it. Run **Update and publish archive → Run workflow** again, leaving **Re-scan all available history** unchecked.
 
 After the run succeeds:
 
@@ -94,6 +96,7 @@ After the run succeeds:
 - Open a month, then one of its numbered days. Replies carry a **Reply** label; **Replies only** shows just replies.
 - Click **Permalink** to open one archived post; **View on Bluesky** opens the original.
 - Run the workflow once more. Posts should remain unique. The last successful sync time updates even when no new posts were found.
+- Check the fetch log for **Mode: incremental update** and **Reached a page of previously archived posts** (or the end of the feed). A typical unchanged archive needs one feed request; a small batch of new posts usually needs two. Each run also makes one profile request. More pages are needed for large gaps or feeds dominated by reposts.
 
 A new search covers **the whole archive**, even if you were viewing one month. Matching is literal and case-sensitive; it does not stem words, ignore spaces, or normalize character width. The searched content is your post text, not image alt text, linked articles, or quoted authors' text. **Show more posts** reveals additional results, 50 at a time; search always checks all loaded posts.
 
@@ -133,18 +136,23 @@ Open **Actions → the failed run → the red job → the red step** to read the
 | Website gives 404 | Confirm both jobs succeeded, use the exact URL in Settings → Pages, include the repository path, and wait a few minutes. |
 | Site says archive could not be loaded | Reload; check `site/data/archive.json` exists and is valid JSON. Do not open `index.html` with `file://`; use the local server below. |
 | No search results | Try a shorter exact phrase with matching case/spacing. Confirm the post text exists in the JSON and the latest sync succeeded. Choose All posts to clear filters. |
-| Posts are missing | Inspect the fetch log and run again after API indexing catches up. Deleted, restricted, or API-unavailable posts cannot be imported. Reposts are intentionally excluded. |
+| Posts are missing | Run again after API indexing catches up. If an older post is still missing, manually run with **Re-scan all available history** checked to search beyond the incremental boundary. Deleted, restricted, or API-unavailable posts cannot be imported. Reposts are intentionally excluded. |
 | Archive JSON is corrupt | Use the file's GitHub **History** to recover a valid previous version. The updater refuses to replace an invalid archive automatically. Do not erase your only backup. |
 | Schedule stopped | Check for an enable-workflow notice and confirm the workflow is on the default branch. See step 7. |
 | Import exceeds the 60-minute job timeout | Raise `timeout-minutes` for the update job and retry, or run locally and commit the result. Very large archives may eventually need a sharded format. Partial imports are never committed. |
 
+## Apply this update to an existing archive
+
+Replace these four files in your GitHub repository: `scripts/update_archive.py`, `.github/workflows/archive.yml`, `tests/test_update_archive.py`, and `README.md`. You can use the GitHub web file editor. Keep your existing `config.json` and `site/data/archive.json`; do not replace the live archive with the empty starter JSON. The existing JSON format works without migration or another full import. Commit the changes and check the new workflow run for **Mode: incremental update**. The existing daily schedule continues unchanged.
+
 ## How it works and what is preserved
 
 - `scripts/update_archive.py` uses only Python 3.11+ standard-library modules. It calls the unauthenticated Bluesky AppView: `app.bsky.actor.getProfile` and `app.bsky.feed.getAuthorFeed` with `posts_with_replies`, 100 entries per page, and pins disabled. [Official author-feed API definition](https://github.com/bluesky-social/atproto/blob/main/lexicons/app/bsky/feed/getAuthorFeed.json).
-- **Every run traverses all available pages.** This is deliberately simpler than cursor checkpoints or stopping at the first known post. It recovers missed/backfilled posts on later runs, handles long gaps, and refreshes metadata. It makes roughly one request per 100 feed entries plus the profile request; a short pause between pages and retries reduce request pressure.
+- **Routine updates fetch recent pages only.** The author-feed API has no `since` parameter, so a small overlap with previously archived posts is necessary. A complete page of known own-account posts marks the stopping boundary. IDs are compared with the archive as it existed before the run, so repeated new posts across pages do not stop pagination early. We do not use the last sync time as a timestamp cutoff: backdated and same-time posts are still captured when encountered. Cursors are followed only within a run and are not saved as checkpoints. If no boundary is found, the run continues to the end. An empty archive or explicit full refresh always scans all available pages. A short pause between pages and retries reduce request pressure.
+- Metadata is refreshed only for posts encountered during the selected scan; older saved posts remain available for browsing and search. Use a manual full refresh to recover late-indexed historical posts or refresh metadata beyond the recent overlap. A bounded incremental scan cannot guarantee recovery of arbitrary older changes.
 - Posts are keyed by their permanent AT URI. Repeated pages cannot create duplicates. Only the configured author's own posts are kept. Replies are identified by `record.reply`; quote posts are retained as authored posts.
 - `site/data/archive.json` contains a format version, the account's DID/profile, the last successful sync timestamp, and posts sorted newest first. Each post stores its URI, CID, original Bluesky URL, original `record`, and hydrated `embed` when available. This preserves Unicode text, original timestamp/offset, reply parent/root references, languages, facets and links, image blob references/alt text/dimensions, card metadata, and quote/video metadata supplied by the API. UTC timestamps stay portable; the browser explicitly displays JST.
-- All API pages must succeed before any save. Network errors, malformed records, repeated cursors, account mismatches, and corrupt existing JSON abort the update. A temporary file is flushed and atomically replaces the archive only when complete. The workflow commits and publishes only after success, serializes its runs, and never force-pushes.
+- All pages required by the selected mode must succeed before any save. Network errors, malformed records, repeated cursors, account mismatches, and corrupt existing JSON abort the update. A temporary file is flushed and atomically replaces the archive only when complete. Failed runs leave both posts and the last successful sync time unchanged; the next attempt starts from the newest page again. The workflow commits and publishes only after success, serializes its runs, and never force-pushes.
 - **Previously archived posts are retained even if later deleted or unavailable on Bluesky.** Posts deleted before the first import cannot be recovered. This is an archive, not a deletion mirror. To remove a post, delete it from Bluesky and remove its entry from the JSON; prior copies may still exist in Git history. Disable the workflow first if you need to stop collection.
 - Image/video bytes and linked web pages are **not downloaded**. Image URLs, original blobs and useful metadata are preserved; image previews depend on the remote host remaining available. Videos link to Bluesky. Export the JSON or clone the repository for a portable copy of the text archive.
 - The site downloads one JSON file and searches it locally with JavaScript `includes`. No external search service, analytics, framework, fonts, or build system are needed. Text and highlights are created using DOM text nodes, and media/link URLs are limited to HTTP(S). The complete JSON must fit browser memory; for very large archives, initial loading/search will become slower and GitHub's file/site limits will apply.
@@ -160,6 +168,9 @@ python3 scripts/update_archive.py
 # Or fetch/validate without modifying the file:
 python3 scripts/update_archive.py --dry-run
 
+# Occasionally re-scan all history to recover older missing posts:
+python3 scripts/update_archive.py --full-refresh
+
 # Preview the static site; leave this running while you browse.
 python3 -m http.server 8000 --bind 127.0.0.1 --directory site
 ```
@@ -174,4 +185,4 @@ node --test tests/search.test.mjs
 node --check site/app.mjs
 ```
 
-Tests cover pagination, duplicate prevention, replies/reposts, Japanese and emoji preservation, retries, cursor loops, corrupt archives, identity checks, failed writes, search beyond the first results page, highlighting, URL safety, and JST date boundaries. These checks also run before each GitHub update.
+Tests cover initial import, incremental stopping, large update gaps, mixed/empty/repost/pinned pages, duplicate prevention, backdated replies, full-history recovery, Japanese and emoji preservation, retries, cursor loops, corrupt archives, identity checks, failed writes, search beyond the first results page, highlighting, URL safety, and JST date boundaries. These checks also run before each GitHub update.
