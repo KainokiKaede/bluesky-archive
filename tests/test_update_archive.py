@@ -85,6 +85,127 @@ class UpdateTests(unittest.TestCase):
         self.run_update([{"feed": []}])
         self.assertEqual(len(updater.load_archive(self.output)["posts"]), 2)
 
+    def test_unchanged_archive_stops_after_one_feed_page(self):
+        self.seed()
+        api = FakeAPI([
+            {"feed": [entry("old")], "cursor": "unneeded-history"},
+            AssertionError("Incremental update fetched old history"),
+        ])
+        data = updater.update(self.config, self.output, get=api, sleep=lambda _: None)
+        self.assertEqual(len(api.calls), 2)  # Profile + one feed page.
+        self.assertEqual(len(data["posts"]), 1)
+
+    def test_incremental_paginates_large_gap_and_finishes_mixed_pages(self):
+        old = [entry(f"old{i}", created="2025-01-01T00:00:00Z") for i in range(200)]
+        self.run_update([{"feed": old[:100], "cursor": "more"}, {"feed": old[100:]}])
+        new = [entry(f"new{i}") for i in range(100)]
+        # A late-indexed, backdated reply after a known post is still new by URI.
+        late = entry("late-reply", created="2020-01-01T00:00:00Z", reply=True)
+        api = FakeAPI([
+            {"feed": new, "cursor": "second"},
+            {"feed": [old[0], late] + old[1:99], "cursor": "third"},
+            {"feed": old[99:199], "cursor": "unneeded-history"},
+            AssertionError("Incremental update fetched old history"),
+        ])
+        data = updater.update(self.config, self.output, get=api, sleep=lambda _: None)
+        self.assertEqual(len(api.calls), 4)
+        self.assertEqual(len(data["posts"]), 301)
+        saved = {post["uri"].split("/")[-1]: post for post in data["posts"]}
+        self.assertIn("reply", saved["late-reply"]["record"])
+        self.assertIn("old199", saved)  # Older archive entries remain untouched.
+
+    def test_reposts_foreign_posts_pins_and_empty_pages_are_not_boundaries(self):
+        self.seed()
+        pinned = entry("old")
+        pinned["reason"] = {"$type": "app.bsky.feed.defs#reasonPin"}
+        api = FakeAPI([
+            {"feed": [entry("old", repost=True)], "cursor": "p2"},
+            {"feed": [entry("foreign", author="did:plc:other")], "cursor": "p3"},
+            {"feed": [pinned], "cursor": "p4"},
+            {"feed": [], "cursor": "p5"},
+            {"feed": [entry("new-reply", reply=True)], "cursor": "p6"},
+            {"feed": [entry("old")], "cursor": "older"},
+            AssertionError("Incremental update fetched old history"),
+        ])
+        data = updater.update(self.config, self.output, get=api, sleep=lambda _: None)
+        self.assertEqual(len(api.calls), 7)
+        self.assertEqual({p["uri"].split("/")[-1] for p in data["posts"]}, {"old", "new-reply"})
+
+    def test_duplicates_from_this_run_do_not_stop_pagination(self):
+        self.seed()
+        api = FakeAPI([
+            {"feed": [entry("new")], "cursor": "p2"},
+            {"feed": [entry("new")], "cursor": "p3"},
+            {"feed": [entry("another-new"), entry("old")], "cursor": "p4"},
+            {"feed": [entry("old")], "cursor": "older"},
+            AssertionError("Incremental update fetched old history"),
+        ])
+        data = updater.update(self.config, self.output, get=api, sleep=lambda _: None)
+        self.assertEqual(len(api.calls), 5)
+        self.assertEqual(len(data["posts"]), 3)
+
+    def test_full_refresh_recovers_history_beyond_incremental_boundary(self):
+        self.seed()
+        pages = [
+            {"feed": [entry("old")], "cursor": "historical"},
+            {"feed": [entry("recovered", created="2019-01-01T00:00:00Z")]},
+        ]
+        incremental = self.run_update(pages)
+        self.assertEqual(len(incremental["posts"]), 1)
+        api = FakeAPI(pages)
+        full = updater.update(self.config, self.output, full_refresh=True, get=api, sleep=lambda _: None)
+        self.assertEqual(len(api.calls), 3)
+        self.assertEqual(len(full["posts"]), 2)
+
+    def test_missing_boundary_reads_to_end_without_dropping_old_posts(self):
+        self.seed()
+        api = FakeAPI([
+            {"feed": [entry("new")], "cursor": "p2"},
+            {"feed": [entry("another-new")]},
+        ])
+        data = updater.update(self.config, self.output, get=api, sleep=lambda _: None)
+        self.assertEqual(len(api.calls), 3)
+        self.assertEqual(len(data["posts"]), 3)
+
+    def test_failed_incremental_run_retries_from_unchanged_archive(self):
+        self.seed()
+        before = self.output.read_bytes()
+        first = {"feed": [entry("new"), entry("old")], "cursor": "p2"}
+        with self.assertRaises(updater.ArchiveError):
+            self.run_update([first, updater.ArchiveError("temporary failure")])
+        self.assertEqual(self.output.read_bytes(), before)
+        data = self.run_update([first, {"feed": [entry("another-new")] }])
+        self.assertEqual(len(data["posts"]), 3)
+
+    def test_full_refresh_failure_after_known_page_preserves_archive(self):
+        self.seed()
+        before = self.output.read_bytes()
+        with self.assertRaises(updater.ArchiveError):
+            self.run_update([
+                {"feed": [entry("old")], "cursor": "older"},
+                updater.ArchiveError("temporary failure"),
+            ], full_refresh=True)
+        self.assertEqual(self.output.read_bytes(), before)
+
+    def test_boundary_page_must_still_pass_all_validation(self):
+        self.seed()
+        before = self.output.read_bytes()
+        invalid = entry("invalid")
+        invalid["post"]["record"]["createdAt"] = "bad date"
+        for page in (
+            {"feed": [entry("old"), invalid], "cursor": "older"},
+            {"feed": [entry("old")], "cursor": 123},
+        ):
+            with self.subTest(page=page), self.assertRaises(updater.ArchiveError):
+                self.run_update([page])
+            self.assertEqual(self.output.read_bytes(), before)
+
+    def test_cli_supports_full_refresh_and_dry_run_together(self):
+        with patch.object(updater.sys, "argv", ["update_archive.py", "--full-refresh", "--dry-run"]), patch.object(updater, "update") as update:
+            self.assertEqual(updater.main(), 0)
+            self.assertTrue(update.call_args.kwargs["full_refresh"])
+            self.assertTrue(update.call_args.kwargs["dry_run"])
+
     def test_failure_on_later_page_preserves_exact_original_bytes(self):
         self.seed()
         before = self.output.read_bytes()
