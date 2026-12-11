@@ -7,8 +7,21 @@
     "description": "かいのきかえで です。同人サークルUNVALANCE代表/音屋/DTM/東方/LifeHack/UT(OB)/陸路世界一周済/1988",
     "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:6dqwcno63e7jsrgjj3rdcbtm/bafkreihhxqlj4tnkr6zhrexqe2ajfsdev3ouyp2nbp5d7l5tdtwumcpxgu"
   },
-  "updated_at": "2026-12-10T14:36:45Z",
+  "updated_at": "2026-12-11T15:25:03Z",
   "posts": [
+    {
+      "uri": "at://did:plc:6dqwcno63e7jsrgjj3rdcbtm/app.bsky.feed.post/3n4fipkb4qk2s",
+      "cid": "bafyreihnceiiywvghlfb36e4u5u6vxdj27z2upyspn4cuye2vomvgo7qpy",
+      "url": "https://bsky.app/profile/did:plc:6dqwcno63e7jsrgjj3rdcbtm/post/3n4fipkb4qk2s",
+      "record": {
+        "$type": "app.bsky.feed.post",
+        "createdAt": "2026-12-11T13:28:30.940Z",
+        "langs": [
+          "en"
+        ],
+        "text": "秘匿されたフォーシーズンズ ↔ 丸見えの東横イン"
+      }
+    },
     {
       "uri": "at://did:plc:6dqwcno63e7jsrgjj3rdcbtm/app.bsky.feed.post/3n477gw4xk22b",
       "cid": "bafyreiezevlam24ilmykr62d23mtimx3xryzcrs5d2baftrmv7hholkavi",
