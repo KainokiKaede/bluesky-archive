@@ -7,8 +7,155 @@
     "description": "かいのきかえで です。同人サークルUNVALANCE代表/音屋/DTM/東方/LifeHack/UT(OB)/陸路世界一周済/1988",
     "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:6dqwcno63e7jsrgjj3rdcbtm/bafkreihhxqlj4tnkr6zhrexqe2ajfsdev3ouyp2nbp5d7l5tdtwumcpxgu"
   },
-  "updated_at": "2026-12-11T15:25:03Z",
+  "updated_at": "2026-12-12T14:55:36Z",
   "posts": [
+    {
+      "uri": "at://did:plc:6dqwcno63e7jsrgjj3rdcbtm/app.bsky.feed.post/3n4i5vp5hzs2g",
+      "cid": "bafyreihbtplrjje7azidqnr6jelqpvpxr4rs3qmauxdhd7yothwkbnhqxu",
+      "url": "https://bsky.app/profile/did:plc:6dqwcno63e7jsrgjj3rdcbtm/post/3n4i5vp5hzs2g",
+      "record": {
+        "$type": "app.bsky.feed.post",
+        "createdAt": "2026-12-12T14:53:05.446Z",
+        "langs": [
+          "en"
+        ],
+        "reply": {
+          "parent": {
+            "cid": "bafyreicet7uha4qdk2birxee2cxrsk7djhlaucs4tuotl4tp65wygoahgq",
+            "uri": "at://did:plc:jk4x5pj3ybsnngf6aamtpe3u/app.bsky.feed.post/3n4hzecuodsk6"
+          },
+          "root": {
+            "cid": "bafyreiesdzxjquy3cnafjyxjy53d742i33k4p6qhbx7tdhrms5bdkjiqaa",
+            "uri": "at://did:plc:jk4x5pj3ybsnngf6aamtpe3u/app.bsky.feed.post/3n4hzaos63kk6"
+          }
+        },
+        "text": "うみねこ曲はゲームで聴くといっそうアガるのでぜひ原作をやっていただきたいですが、原作は手放しにはオススメしかねるというのもまた事実なので難しいところ……。"
+      }
+    },
+    {
+      "uri": "at://did:plc:6dqwcno63e7jsrgjj3rdcbtm/app.bsky.feed.post/3n4h7cce3es2c",
+      "cid": "bafyreigmyzr6xdptnhc2cnhzwms4agoe4aqt3dm5kqjnh4kcm3qbnflcny",
+      "url": "https://bsky.app/profile/did:plc:6dqwcno63e7jsrgjj3rdcbtm/post/3n4h7cce3es2c",
+      "record": {
+        "$type": "app.bsky.feed.post",
+        "createdAt": "2026-12-12T05:45:22.243Z",
+        "embed": {
+          "$type": "app.bsky.embed.external",
+          "external": {
+            "description": "静岡県静岡市のお礼の品や地域情報を紹介。お礼の品や地域情報が満載のふるさと納税No.1サイト「ふるさとチョイス」なら、地域の魅力を知ったうえで、あなたが応援したい地域に簡単・便利にふるさと納税で寄付ができます。",
+            "thumb": {
+              "$type": "blob",
+              "ref": {
+                "$link": "bafkreie32rw2fmsuzltny4gtg6ql4febizj45zyjv2o22fp7hl2767mfoq"
+              },
+              "mimeType": "image/jpeg",
+              "size": 95823
+            },
+            "title": "アンフィニ FD3S RX-7(ヴィンテージレッド) - 静岡県静岡市｜ふるさとチョイス - ふるさと納税サイト",
+            "uri": "https://www.furusato-tax.jp/product/detail/22100/7216762"
+          }
+        },
+        "facets": [
+          {
+            "features": [
+              {
+                "$type": "app.bsky.richtext.facet#link",
+                "uri": "https://www.furusato-tax.jp/product/detail/22100/7216762"
+              }
+            ],
+            "index": {
+              "byteEnd": 43,
+              "byteStart": 8
+            }
+          }
+        ],
+        "langs": [
+          "en"
+        ],
+        "reply": {
+          "parent": {
+            "cid": "bafyreic2pff6xho3rtkqbxo5qao7ya7ilqvodmhh6gwkb5rknfxsyh6cua",
+            "uri": "at://did:plc:mk3vvdze2qkgh5w4uyhkwmni/app.bsky.feed.post/3n4h5u4asa22d"
+          },
+          "root": {
+            "cid": "bafyreidf74r4n6pq7purmxrf6m4xmcbje77wgfdddi6diq432qt4m5nht4",
+            "uri": "at://did:plc:mk3vvdze2qkgh5w4uyhkwmni/app.bsky.feed.post/3n4gv2sjqj224"
+          }
+        },
+        "text": "ほい\n\nwww.furusato-tax.jp/product/deta..."
+      },
+      "embed": {
+        "external": {
+          "uri": "https://www.furusato-tax.jp/product/detail/22100/7216762",
+          "title": "アンフィニ FD3S RX-7(ヴィンテージレッド) - 静岡県静岡市｜ふるさとチョイス - ふるさと納税サイト",
+          "description": "静岡県静岡市のお礼の品や地域情報を紹介。お礼の品や地域情報が満載のふるさと納税No.1サイト「ふるさとチョイス」なら、地域の魅力を知ったうえで、あなたが応援したい地域に簡単・便利にふるさと納税で寄付ができます。",
+          "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:6dqwcno63e7jsrgjj3rdcbtm/bafkreie32rw2fmsuzltny4gtg6ql4febizj45zyjv2o22fp7hl2767mfoq"
+        },
+        "$type": "app.bsky.embed.external#view"
+      }
+    },
+    {
+      "uri": "at://did:plc:6dqwcno63e7jsrgjj3rdcbtm/app.bsky.feed.post/3n4h37j7hic24",
+      "cid": "bafyreie6qf3l5afyh52j5kdce5mwhretwmwqpgncvwbvlhhzuyoguuujpu",
+      "url": "https://bsky.app/profile/did:plc:6dqwcno63e7jsrgjj3rdcbtm/post/3n4h37j7hic24",
+      "record": {
+        "$type": "app.bsky.feed.post",
+        "createdAt": "2026-12-12T04:32:13.798Z",
+        "embed": {
+          "$type": "app.bsky.embed.external",
+          "external": {
+            "description": "三重県明和町のお礼の品や地域情報を紹介。お礼の品や地域情報が満載のふるさと納税No.1サイト「ふるさとチョイス」なら、地域の魅力を知ったうえで、あなたが応援したい地域に簡単・便利にふるさと納税で寄付ができます。",
+            "thumb": {
+              "$type": "blob",
+              "ref": {
+                "$link": "bafkreid2aqassjvdkabwhbqyorga6myg2dmwovalwat5bi4her4wutgrsm"
+              },
+              "mimeType": "image/jpeg",
+              "size": 138194
+            },
+            "title": "R34GT-R クルウチ レースカー 公道仕様ベース 人気 日産 ニッサン ジーティーアール スポーツカー スカイライン スペシャルモデル 三重 明和 E1653 - 三重県明和町｜ふるさとチョイス - ふるさと納税サイト",
+            "uri": "https://www.furusato-tax.jp/product/detail/24442/6784405"
+          }
+        },
+        "facets": [
+          {
+            "features": [
+              {
+                "$type": "app.bsky.richtext.facet#link",
+                "uri": "https://www.furusato-tax.jp/product/detail/24442/6784405"
+              }
+            ],
+            "index": {
+              "byteEnd": 57,
+              "byteStart": 22
+            }
+          }
+        ],
+        "langs": [
+          "en"
+        ],
+        "reply": {
+          "parent": {
+            "cid": "bafyreidf74r4n6pq7purmxrf6m4xmcbje77wgfdddi6diq432qt4m5nht4",
+            "uri": "at://did:plc:mk3vvdze2qkgh5w4uyhkwmni/app.bsky.feed.post/3n4gv2sjqj224"
+          },
+          "root": {
+            "cid": "bafyreidf74r4n6pq7purmxrf6m4xmcbje77wgfdddi6diq432qt4m5nht4",
+            "uri": "at://did:plc:mk3vvdze2qkgh5w4uyhkwmni/app.bsky.feed.post/3n4gv2sjqj224"
+          }
+        },
+        "text": "GT-R 乗り換えて\n\nwww.furusato-tax.jp/product/deta..."
+      },
+      "embed": {
+        "external": {
+          "uri": "https://www.furusato-tax.jp/product/detail/24442/6784405",
+          "title": "R34GT-R クルウチ レースカー 公道仕様ベース 人気 日産 ニッサン ジーティーアール スポーツカー スカイライン スペシャルモデル 三重 明和 E1653 - 三重県明和町｜ふるさとチョイス - ふるさと納税サイト",
+          "description": "三重県明和町のお礼の品や地域情報を紹介。お礼の品や地域情報が満載のふるさと納税No.1サイト「ふるさとチョイス」なら、地域の魅力を知ったうえで、あなたが応援したい地域に簡単・便利にふるさと納税で寄付ができます。",
+          "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:6dqwcno63e7jsrgjj3rdcbtm/bafkreid2aqassjvdkabwhbqyorga6myg2dmwovalwat5bi4her4wutgrsm"
+        },
+        "$type": "app.bsky.embed.external#view"
+      }
+    },
     {
       "uri": "at://did:plc:6dqwcno63e7jsrgjj3rdcbtm/app.bsky.feed.post/3n4fipkb4qk2s",
       "cid": "bafyreihnceiiywvghlfb36e4u5u6vxdj27z2upyspn4cuye2vomvgo7qpy",
