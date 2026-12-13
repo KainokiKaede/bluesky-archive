@@ -7,8 +7,86 @@
     "description": "かいのきかえで です。同人サークルUNVALANCE代表/音屋/DTM/東方/LifeHack/UT(OB)/陸路世界一周済/1988",
     "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:6dqwcno63e7jsrgjj3rdcbtm/bafkreihhxqlj4tnkr6zhrexqe2ajfsdev3ouyp2nbp5d7l5tdtwumcpxgu"
   },
-  "updated_at": "2026-12-12T14:55:36Z",
+  "updated_at": "2026-12-13T13:37:41Z",
   "posts": [
+    {
+      "uri": "at://did:plc:6dqwcno63e7jsrgjj3rdcbtm/app.bsky.feed.post/3n4i7klbo7s2g",
+      "cid": "bafyreicxwulyxe6k3ivn3xo5dtbe7pyr6sjknbjanhv2xu6scjvpldkpyq",
+      "url": "https://bsky.app/profile/did:plc:6dqwcno63e7jsrgjj3rdcbtm/post/3n4i7klbo7s2g",
+      "record": {
+        "$type": "app.bsky.feed.post",
+        "createdAt": "2026-12-12T15:22:39.779Z",
+        "langs": [
+          "en"
+        ],
+        "text": "うみねこは漫画版は手放しでおすすめできるんですが、私としては原作の杭の音や笑い声、ride on やオープニング曲などを含めた総合的な体験が良かったので、それらをぜひ体験してほしいという思いもあり難しい。"
+      }
+    },
+    {
+      "uri": "at://did:plc:6dqwcno63e7jsrgjj3rdcbtm/app.bsky.feed.post/3n4i74ojx6k2g",
+      "cid": "bafyreigdouz5hlpivlyplojv74ry6toarfmf64prc7dzl67nndo7zvtvte",
+      "url": "https://bsky.app/profile/did:plc:6dqwcno63e7jsrgjj3rdcbtm/post/3n4i74ojx6k2g",
+      "record": {
+        "$type": "app.bsky.feed.post",
+        "createdAt": "2026-12-12T15:14:53.433Z",
+        "embed": {
+          "$type": "app.bsky.embed.external",
+          "external": {
+            "description": "うみねこの布教が進まない理由はまあこのコラ画像の通りなので…\n#敷居が高ぇ",
+            "thumb": {
+              "$type": "blob",
+              "ref": {
+                "$link": "bafkreiaqgvxbwti37xv3ojsrfyrrh2ajcb4haojxaqrasa5uy6fynfvhwa"
+              },
+              "mimeType": "image/jpeg",
+              "size": 772850
+            },
+            "title": "九兆 (@kyu_tyou99) on X",
+            "uri": "https://x.com/kyu_tyou99/status/1574958083285319682?a=jb-h3H_CRYCSavnOtss&s=46"
+          }
+        },
+        "facets": [
+          {
+            "features": [
+              {
+                "$type": "app.bsky.richtext.facet#link",
+                "uri": "https://x.com/kyu_tyou99/status/1574958083285319682?a=jb-h3H_CRYCSavnOtss&s=46"
+              }
+            ],
+            "index": {
+              "byteEnd": 107,
+              "byteStart": 86
+            }
+          }
+        ],
+        "langs": [
+          "en"
+        ],
+        "text": "うみねこについてはこのコラが私の意見をほぼ代弁している。\n\nx.com/kyu_tyou99/s..."
+      },
+      "embed": {
+        "external": {
+          "uri": "https://x.com/kyu_tyou99/status/1574958083285319682?a=jb-h3H_CRYCSavnOtss&s=46",
+          "title": "九兆 (@kyu_tyou99) on X",
+          "description": "うみねこの布教が進まない理由はまあこのコラ画像の通りなので…\n#敷居が高ぇ",
+          "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:6dqwcno63e7jsrgjj3rdcbtm/bafkreiaqgvxbwti37xv3ojsrfyrrh2ajcb4haojxaqrasa5uy6fynfvhwa"
+        },
+        "$type": "app.bsky.embed.external#view"
+      }
+    },
+    {
+      "uri": "at://did:plc:6dqwcno63e7jsrgjj3rdcbtm/app.bsky.feed.post/3n4i6z7iyts2g",
+      "cid": "bafyreidzc5itfunkhjw5rweq6mwrpj3c6pcnwvkjm572eygjumbh3k7udy",
+      "url": "https://bsky.app/profile/did:plc:6dqwcno63e7jsrgjj3rdcbtm/post/3n4i6z7iyts2g",
+      "record": {
+        "$type": "app.bsky.feed.post",
+        "createdAt": "2026-12-12T15:12:57.010Z",
+        "langs": [
+          "en"
+        ],
+        "text": "またうみねこやりてぇけど2度はやりたくねぇ（矛盾）"
+      }
+    },
     {
       "uri": "at://did:plc:6dqwcno63e7jsrgjj3rdcbtm/app.bsky.feed.post/3n4i5vp5hzs2g",
       "cid": "bafyreihbtplrjje7azidqnr6jelqpvpxr4rs3qmauxdhd7yothwkbnhqxu",
