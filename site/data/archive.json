@@ -7,8 +7,106 @@
     "description": "かいのきかえで です。同人サークルUNVALANCE代表/音屋/DTM/東方/LifeHack/UT(OB)/陸路世界一周済/1988",
     "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:6dqwcno63e7jsrgjj3rdcbtm/bafkreihhxqlj4tnkr6zhrexqe2ajfsdev3ouyp2nbp5d7l5tdtwumcpxgu"
   },
-  "updated_at": "2026-12-13T13:37:41Z",
+  "updated_at": "2026-12-14T14:32:29Z",
   "posts": [
+    {
+      "uri": "at://did:plc:6dqwcno63e7jsrgjj3rdcbtm/app.bsky.feed.post/3n4n3iobprk2f",
+      "cid": "bafyreib7md7cbchi5enfla7t6towezkvqnijwxjxgyxx4mdcczsmctibzq",
+      "url": "https://bsky.app/profile/did:plc:6dqwcno63e7jsrgjj3rdcbtm/post/3n4n3iobprk2f",
+      "record": {
+        "$type": "app.bsky.feed.post",
+        "createdAt": "2026-12-14T13:53:19.542Z",
+        "langs": [
+          "en"
+        ],
+        "text": "「今年中にヴォイニッチ写本が解読されるか」みたいな賭けすら成立する勢いだ。"
+      }
+    },
+    {
+      "uri": "at://did:plc:6dqwcno63e7jsrgjj3rdcbtm/app.bsky.feed.post/3n4myajkzgs2f",
+      "cid": "bafyreibi2sispmvfbnjzr6btxwmelhzrebqlnqd5zg2w43vaehng3yalmi",
+      "url": "https://bsky.app/profile/did:plc:6dqwcno63e7jsrgjj3rdcbtm/post/3n4myajkzgs2f",
+      "record": {
+        "$type": "app.bsky.feed.post",
+        "createdAt": "2026-12-14T12:55:04.942Z",
+        "langs": [
+          "en"
+        ],
+        "text": "AIに屈するしかないか。"
+      }
+    },
+    {
+      "uri": "at://did:plc:6dqwcno63e7jsrgjj3rdcbtm/app.bsky.feed.post/3n4ms5ewzds2f",
+      "cid": "bafyreibaormcsd2ateyiem4hacqngou5hwgqj3lwuiaqrpkhtkyh6k6p7y",
+      "url": "https://bsky.app/profile/did:plc:6dqwcno63e7jsrgjj3rdcbtm/post/3n4ms5ewzds2f",
+      "record": {
+        "$type": "app.bsky.feed.post",
+        "createdAt": "2026-12-14T11:05:56.980Z",
+        "langs": [
+          "en"
+        ],
+        "reply": {
+          "parent": {
+            "cid": "bafyreienxe5sjy3ahdtq7meg2ad5yk2xdygtjiv3oecjb4hlp3xjnwa44q",
+            "uri": "at://did:plc:gt5rnxyhp4rs2mni4wy3st74/app.bsky.feed.post/3n4mrwegkys2l"
+          },
+          "root": {
+            "cid": "bafyreifo4746gimo7vnb3gjaoq6q4lq5dw4hvo3ad72hfo3lenujec4avu",
+            "uri": "at://did:plc:4ippg4cmetqpx4ynfwyi7lop/app.bsky.feed.post/3n4mqwyhsec2c"
+          }
+        },
+        "text": "シェンゲン協定はビジネス目的の来日もカバーしてるっぽいからビザも問題なさそうね。"
+      }
+    },
+    {
+      "uri": "at://did:plc:6dqwcno63e7jsrgjj3rdcbtm/app.bsky.feed.post/3n4mrux4ins2f",
+      "cid": "bafyreieyjnxmcyh6b6gz7incy5etygoqhryjxzhiqrykg2qir67nbev7eu",
+      "url": "https://bsky.app/profile/did:plc:6dqwcno63e7jsrgjj3rdcbtm/post/3n4mrux4ins2f",
+      "record": {
+        "$type": "app.bsky.feed.post",
+        "createdAt": "2026-12-14T11:01:14.044Z",
+        "langs": [
+          "en"
+        ],
+        "reply": {
+          "parent": {
+            "cid": "bafyreifdq6gc4jny4pvvjh5yovumev664jmfvlhwz7hgx7fblf4d5ottfm",
+            "uri": "at://did:plc:4ippg4cmetqpx4ynfwyi7lop/app.bsky.feed.post/3n4mrethw422c"
+          },
+          "root": {
+            "cid": "bafyreifo4746gimo7vnb3gjaoq6q4lq5dw4hvo3ad72hfo3lenujec4avu",
+            "uri": "at://did:plc:4ippg4cmetqpx4ynfwyi7lop/app.bsky.feed.post/3n4mqwyhsec2c"
+          }
+        },
+        "text": "プレゼントの配布が就労とみなされるか否かが論点となろう"
+      }
+    },
+    {
+      "uri": "at://did:plc:6dqwcno63e7jsrgjj3rdcbtm/app.bsky.feed.post/3n4mrdtfldc2f",
+      "cid": "bafyreibnu7y7k2fwarqoccghcvoxdhtlcqia77xn4o2u6oktcwsnqpbgy4",
+      "url": "https://bsky.app/profile/did:plc:6dqwcno63e7jsrgjj3rdcbtm/post/3n4mrdtfldc2f",
+      "record": {
+        "$type": "app.bsky.feed.post",
+        "createdAt": "2026-12-14T10:51:39.721Z",
+        "langs": [
+          "en"
+        ],
+        "text": "数学の難問を次々とAIが解いていっている現状をシンギュラリティと呼ばずに何と呼ぶのか。我々はシンギュラリティのただなかにいる。"
+      }
+    },
+    {
+      "uri": "at://did:plc:6dqwcno63e7jsrgjj3rdcbtm/app.bsky.feed.post/3n4mkkrrca22f",
+      "cid": "bafyreif7mflfmr3rgnh466qohhgqm3mzzvvb4xed5jkrp5jnbpgoupyfzi",
+      "url": "https://bsky.app/profile/did:plc:6dqwcno63e7jsrgjj3rdcbtm/post/3n4mkkrrca22f",
+      "record": {
+        "$type": "app.bsky.feed.post",
+        "createdAt": "2026-12-14T08:50:16.695Z",
+        "langs": [
+          "en"
+        ],
+        "text": "急に寒いなオイ"
+      }
+    },
     {
       "uri": "at://did:plc:6dqwcno63e7jsrgjj3rdcbtm/app.bsky.feed.post/3n4i7klbo7s2g",
       "cid": "bafyreicxwulyxe6k3ivn3xo5dtbe7pyr6sjknbjanhv2xu6scjvpldkpyq",
