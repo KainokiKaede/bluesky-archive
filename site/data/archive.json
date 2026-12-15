@@ -7,8 +7,31 @@
     "description": "かいのきかえで です。同人サークルUNVALANCE代表/音屋/DTM/東方/LifeHack/UT(OB)/陸路世界一周済/1988",
     "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:6dqwcno63e7jsrgjj3rdcbtm/bafkreihhxqlj4tnkr6zhrexqe2ajfsdev3ouyp2nbp5d7l5tdtwumcpxgu"
   },
-  "updated_at": "2026-12-14T14:32:29Z",
+  "updated_at": "2026-12-15T19:40:01Z",
   "posts": [
+    {
+      "uri": "at://did:plc:6dqwcno63e7jsrgjj3rdcbtm/app.bsky.feed.post/3n4ol2n3hnk2f",
+      "cid": "bafyreiazfvki7vdtucze7zfbagguzx3hpgjsdch62qczqpsernhdpaovcq",
+      "url": "https://bsky.app/profile/did:plc:6dqwcno63e7jsrgjj3rdcbtm/post/3n4ol2n3hnk2f",
+      "record": {
+        "$type": "app.bsky.feed.post",
+        "createdAt": "2026-12-15T04:04:28.134Z",
+        "langs": [
+          "en"
+        ],
+        "reply": {
+          "parent": {
+            "cid": "bafyreifjm4meflaonlohdmmtbs2x3uma24ecmhrsgovojxbewsuggrh4x4",
+            "uri": "at://did:plc:ozqu5dgl4ho6stqvwfqcskx3/app.bsky.feed.post/3n4ochwpfx22y"
+          },
+          "root": {
+            "cid": "bafyreibnu7y7k2fwarqoccghcvoxdhtlcqia77xn4o2u6oktcwsnqpbgy4",
+            "uri": "at://did:plc:6dqwcno63e7jsrgjj3rdcbtm/app.bsky.feed.post/3n4mrdtfldc2f"
+          }
+        },
+        "text": "自分も詳しくないんだけど、たぶん証明は、証明したいものと前提とするものをそれぞれ機械可読な形式に置き換えた上で、それらの間を演繹的に繋げるかという部分の検証を計算機にやらせている。だから論点は、機械可読にした際に証明したいものとのズレが生じていないかや、計算機にやらせた部分にバグがないかというところになってるんだと思う。演繹的な推論をしている部分を人間が読める形に直せば人間にも正しさを検証できるとは思うが、人間に理解しやすい形になっているかは別問題だと思われる。"
+      }
+    },
     {
       "uri": "at://did:plc:6dqwcno63e7jsrgjj3rdcbtm/app.bsky.feed.post/3n4n3iobprk2f",
       "cid": "bafyreib7md7cbchi5enfla7t6towezkvqnijwxjxgyxx4mdcczsmctibzq",
