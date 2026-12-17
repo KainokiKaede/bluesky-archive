@@ -7,8 +7,60 @@
     "description": "かいのきかえで です。同人サークルUNVALANCE代表/音屋/DTM/東方/LifeHack/UT(OB)/陸路世界一周済/1988",
     "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:6dqwcno63e7jsrgjj3rdcbtm/bafkreihhxqlj4tnkr6zhrexqe2ajfsdev3ouyp2nbp5d7l5tdtwumcpxgu"
   },
-  "updated_at": "2026-12-16T11:48:08Z",
+  "updated_at": "2026-12-17T06:09:20Z",
   "posts": [
+    {
+      "uri": "at://did:plc:6dqwcno63e7jsrgjj3rdcbtm/app.bsky.feed.post/3n4t66hk2zs2a",
+      "cid": "bafyreicsfeqtoh4ov5my7duycqezpg2dlvy7bhwyecqfbngtfxasprsl4u",
+      "url": "https://bsky.app/profile/did:plc:6dqwcno63e7jsrgjj3rdcbtm/post/3n4t66hk2zs2a",
+      "record": {
+        "$type": "app.bsky.feed.post",
+        "createdAt": "2026-12-16T23:57:16.585Z",
+        "embed": {
+          "$type": "app.bsky.embed.external",
+          "external": {
+            "description": "名字由来net｜甘南備さんの名字の由来",
+            "thumb": {
+              "$type": "blob",
+              "ref": {
+                "$link": "bafkreigse7zq3y2wgyi7blrfvazfmjox5aajc64n5r6tju75ujzetu7wky"
+              },
+              "mimeType": "image/jpeg",
+              "size": 32870
+            },
+            "title": "甘南備さんの名字の由来",
+            "uri": "https://myoji-yurai.net/sp/searchResult.htm?myojiKanji=甘南備"
+          }
+        },
+        "facets": [
+          {
+            "features": [
+              {
+                "$type": "app.bsky.richtext.facet#link",
+                "uri": "https://myoji-yurai.net/sp/searchResult.htm?myojiKanji=甘南備"
+              }
+            ],
+            "index": {
+              "byteEnd": 75,
+              "byteStart": 44
+            }
+          }
+        ],
+        "langs": [
+          "en"
+        ],
+        "text": "カンナビって苗字があるのか。\n\nmyoji-yurai.net/sp/searchRes..."
+      },
+      "embed": {
+        "external": {
+          "uri": "https://myoji-yurai.net/sp/searchResult.htm?myojiKanji=甘南備",
+          "title": "甘南備さんの名字の由来",
+          "description": "名字由来net｜甘南備さんの名字の由来",
+          "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:6dqwcno63e7jsrgjj3rdcbtm/bafkreigse7zq3y2wgyi7blrfvazfmjox5aajc64n5r6tju75ujzetu7wky"
+        },
+        "$type": "app.bsky.embed.external#view"
+      }
+    },
     {
       "uri": "at://did:plc:6dqwcno63e7jsrgjj3rdcbtm/app.bsky.feed.post/3n4ol2n3hnk2f",
       "cid": "bafyreiazfvki7vdtucze7zfbagguzx3hpgjsdch62qczqpsernhdpaovcq",
