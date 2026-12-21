@@ -7,8 +7,99 @@
     "description": "かいのきかえで です。同人サークルUNVALANCE代表/音屋/DTM/東方/LifeHack/UT(OB)/陸路世界一周済/1988",
     "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:6dqwcno63e7jsrgjj3rdcbtm/bafkreihhxqlj4tnkr6zhrexqe2ajfsdev3ouyp2nbp5d7l5tdtwumcpxgu"
   },
-  "updated_at": "2026-12-20T05:19:44Z",
+  "updated_at": "2026-12-21T05:55:05Z",
   "posts": [
+    {
+      "uri": "at://did:plc:6dqwcno63e7jsrgjj3rdcbtm/app.bsky.feed.post/3n53m6qulcc2t",
+      "cid": "bafyreigngdxful4capatfa5hbhrqvcxl67mmrq3e74oielskmaig4ur7ra",
+      "url": "https://bsky.app/profile/did:plc:6dqwcno63e7jsrgjj3rdcbtm/post/3n53m6qulcc2t",
+      "record": {
+        "$type": "app.bsky.feed.post",
+        "createdAt": "2026-12-20T08:29:16.662Z",
+        "langs": [
+          "en"
+        ],
+        "text": "雪が降ってきましたね、道理で寒いわけですよ"
+      }
+    },
+    {
+      "uri": "at://did:plc:6dqwcno63e7jsrgjj3rdcbtm/app.bsky.feed.post/3n53lzp77h22t",
+      "cid": "bafyreiglevpphcejvayla2nwug5e4nsrcto6usisib6uelynfoyrfjpvue",
+      "url": "https://bsky.app/profile/did:plc:6dqwcno63e7jsrgjj3rdcbtm/post/3n53lzp77h22t",
+      "record": {
+        "$type": "app.bsky.feed.post",
+        "createdAt": "2026-12-20T08:26:27.141Z",
+        "langs": [
+          "en"
+        ],
+        "text": "この時期はリュックにコミケのリストバンドを忍ばせて正気を保ってる"
+      }
+    },
+    {
+      "uri": "at://did:plc:6dqwcno63e7jsrgjj3rdcbtm/app.bsky.feed.post/3n53hyzfhmc2v",
+      "cid": "bafyreie65rjmc4sd4xptr3pxhbn3ts2hrosow4cfouydhuh5d75cxk2k7a",
+      "url": "https://bsky.app/profile/did:plc:6dqwcno63e7jsrgjj3rdcbtm/post/3n53hyzfhmc2v",
+      "record": {
+        "$type": "app.bsky.feed.post",
+        "createdAt": "2026-12-20T07:14:29.309Z",
+        "embed": {
+          "$type": "app.bsky.embed.external",
+          "external": {
+            "description": "YouTube video by Suisei Channel",
+            "thumb": {
+              "$type": "blob",
+              "ref": {
+                "$link": "bafkreiblo2ltbuurn7oym6wnoh7j542bdyist6oxrupdxebbttwmh77loe"
+              },
+              "mimeType": "image/jpeg",
+              "size": 126379
+            },
+            "title": "もうどうなってもいいや / 星街すいせい(official)",
+            "uri": "https://www.youtube.com/watch?v=ojZaWERcbaI"
+          }
+        },
+        "facets": [
+          {
+            "features": [
+              {
+                "$type": "app.bsky.richtext.facet#link",
+                "uri": "https://www.youtube.com/watch?v=ojZaWERcbaI"
+              }
+            ],
+            "index": {
+              "byteEnd": 31,
+              "byteStart": 0
+            }
+          }
+        ],
+        "langs": [
+          "ja"
+        ],
+        "text": "www.youtube.com/watch?v=ojZa..."
+      },
+      "embed": {
+        "external": {
+          "uri": "https://www.youtube.com/watch?v=ojZaWERcbaI",
+          "title": "もうどうなってもいいや / 星街すいせい(official)",
+          "description": "YouTube video by Suisei Channel",
+          "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:6dqwcno63e7jsrgjj3rdcbtm/bafkreiblo2ltbuurn7oym6wnoh7j542bdyist6oxrupdxebbttwmh77loe"
+        },
+        "$type": "app.bsky.embed.external#view"
+      }
+    },
+    {
+      "uri": "at://did:plc:6dqwcno63e7jsrgjj3rdcbtm/app.bsky.feed.post/3n53dojb3sc2t",
+      "cid": "bafyreifxo364lgdmuacsby6ukkqcs5m4wx26thrm3hr7tmgqlssoadu2li",
+      "url": "https://bsky.app/profile/did:plc:6dqwcno63e7jsrgjj3rdcbtm/post/3n53dojb3sc2t",
+      "record": {
+        "$type": "app.bsky.feed.post",
+        "createdAt": "2026-12-20T05:57:01.874Z",
+        "langs": [
+          "en"
+        ],
+        "text": "しんどすぎてアルシンドになっちゃうよ"
+      }
+    },
     {
       "uri": "at://did:plc:6dqwcno63e7jsrgjj3rdcbtm/app.bsky.feed.post/3n4t66hk2zs2a",
       "cid": "bafyreicsfeqtoh4ov5my7duycqezpg2dlvy7bhwyecqfbngtfxasprsl4u",
