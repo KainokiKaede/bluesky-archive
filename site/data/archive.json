@@ -7,8 +7,48 @@
     "description": "かいのきかえで です。同人サークルUNVALANCE代表/音屋/DTM/東方/LifeHack/UT(OB)/陸路世界一周済/1988",
     "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:6dqwcno63e7jsrgjj3rdcbtm/bafkreihhxqlj4tnkr6zhrexqe2ajfsdev3ouyp2nbp5d7l5tdtwumcpxgu"
   },
-  "updated_at": "2026-12-21T05:55:05Z",
+  "updated_at": "2026-12-22T06:51:22Z",
   "posts": [
+    {
+      "uri": "at://did:plc:6dqwcno63e7jsrgjj3rdcbtm/app.bsky.feed.post/3n5acbbwil224",
+      "cid": "bafyreicn4leeyphauq3jnwjjluqnlyt55sobsahhikawagsim7nohdruwi",
+      "url": "https://bsky.app/profile/did:plc:6dqwcno63e7jsrgjj3rdcbtm/post/3n5acbbwil224",
+      "record": {
+        "$type": "app.bsky.feed.post",
+        "createdAt": "2026-12-22T05:15:02.929Z",
+        "facets": [
+          {
+            "features": [
+              {
+                "$type": "app.bsky.richtext.facet#tag",
+                "tag": "PonPonPain"
+              }
+            ],
+            "index": {
+              "byteEnd": 11,
+              "byteStart": 0
+            }
+          }
+        ],
+        "langs": [
+          "en"
+        ],
+        "text": "#PonPonPain"
+      }
+    },
+    {
+      "uri": "at://did:plc:6dqwcno63e7jsrgjj3rdcbtm/app.bsky.feed.post/3n57opgfn322t",
+      "cid": "bafyreifqlkmm7gxqwukyhc6atelj5icsyo24nojw4tryafgeedynrdgz6q",
+      "url": "https://bsky.app/profile/did:plc:6dqwcno63e7jsrgjj3rdcbtm/post/3n57opgfn322t",
+      "record": {
+        "$type": "app.bsky.feed.post",
+        "createdAt": "2026-12-21T23:25:02.546Z",
+        "langs": [
+          "en"
+        ],
+        "text": "某全文、一般人が読んだだけでは実際に何が起こったのかはほぼ分からないと思う。ただこれを読んで何が起こったのか分かる人がトップにいてほしいというのはそうだし、たとえ分からなくても違和感を感じとって何が起こったのか調査できる人がトップにいてほしいというのはそうだと思うので、交代は必要かなとも思う。"
+      }
+    },
     {
       "uri": "at://did:plc:6dqwcno63e7jsrgjj3rdcbtm/app.bsky.feed.post/3n53m6qulcc2t",
       "cid": "bafyreigngdxful4capatfa5hbhrqvcxl67mmrq3e74oielskmaig4ur7ra",
