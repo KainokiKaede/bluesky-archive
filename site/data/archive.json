@@ -7,8 +7,60 @@
     "description": "かいのきかえで です。同人サークルUNVALANCE代表/音屋/DTM/東方/LifeHack/UT(OB)/陸路世界一周済/1988",
     "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:6dqwcno63e7jsrgjj3rdcbtm/bafkreihhxqlj4tnkr6zhrexqe2ajfsdev3ouyp2nbp5d7l5tdtwumcpxgu"
   },
-  "updated_at": "2026-12-24T06:24:47Z",
+  "updated_at": "2026-12-25T06:29:39Z",
   "posts": [
+    {
+      "uri": "at://did:plc:6dqwcno63e7jsrgjj3rdcbtm/app.bsky.feed.post/3n5hl6zlbo22x",
+      "cid": "bafyreiaw2gjrsv7yvlzxewtvlrqj4mgtrgfla4xyao476ed7ypzayirw2m",
+      "url": "https://bsky.app/profile/did:plc:6dqwcno63e7jsrgjj3rdcbtm/post/3n5hl6zlbo22x",
+      "record": {
+        "$type": "app.bsky.feed.post",
+        "createdAt": "2026-12-25T02:43:28.913Z",
+        "langs": [
+          "ja"
+        ],
+        "text": "肺病やみ"
+      }
+    },
+    {
+      "uri": "at://did:plc:6dqwcno63e7jsrgjj3rdcbtm/app.bsky.feed.post/3n5fzwaor7s2f",
+      "cid": "bafyreieekl4q6bug4l6uoxn455biifbr7c3dzx6csie6my4bemooq3my6q",
+      "url": "https://bsky.app/profile/did:plc:6dqwcno63e7jsrgjj3rdcbtm/post/3n5fzwaor7s2f",
+      "record": {
+        "$type": "app.bsky.feed.post",
+        "createdAt": "2026-12-24T12:01:41.027Z",
+        "langs": [
+          "en"
+        ],
+        "text": "昨日から最悪な体験をしていたため京成が脱線してたのをいま知った。"
+      }
+    },
+    {
+      "uri": "at://did:plc:6dqwcno63e7jsrgjj3rdcbtm/app.bsky.feed.post/3n5fzsjsxk22f",
+      "cid": "bafyreibxylgx5icepe7c2b7gr6sg3akiacukmhvswuhfxe4tvilrvqtji4",
+      "url": "https://bsky.app/profile/did:plc:6dqwcno63e7jsrgjj3rdcbtm/post/3n5fzsjsxk22f",
+      "record": {
+        "$type": "app.bsky.feed.post",
+        "createdAt": "2026-12-24T11:59:36.385Z",
+        "langs": [
+          "en"
+        ],
+        "text": "インターネット弱音おじさんの名を恣にしている。"
+      }
+    },
+    {
+      "uri": "at://did:plc:6dqwcno63e7jsrgjj3rdcbtm/app.bsky.feed.post/3n5fyzqizwk2f",
+      "cid": "bafyreiexm3eypxrrms2w3okycrdmpwtf4l4ybn4mthkl6nmieivlea4wxi",
+      "url": "https://bsky.app/profile/did:plc:6dqwcno63e7jsrgjj3rdcbtm/post/3n5fyzqizwk2f",
+      "record": {
+        "$type": "app.bsky.feed.post",
+        "createdAt": "2026-12-24T11:45:44.536Z",
+        "langs": [
+          "en"
+        ],
+        "text": "今年一番最悪な体験してた"
+      }
+    },
     {
       "uri": "at://did:plc:6dqwcno63e7jsrgjj3rdcbtm/app.bsky.feed.post/3n5aivhqyqs2z",
       "cid": "bafyreidftdnxvsbq3fsbcvfrijx56lpzmie2h57q6qpmxgcwq7fq2b2z7a",
