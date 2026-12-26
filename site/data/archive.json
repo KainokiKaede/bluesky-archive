@@ -7,8 +7,173 @@
     "description": "かいのきかえで です。同人サークルUNVALANCE代表/音屋/DTM/東方/LifeHack/UT(OB)/陸路世界一周済/1988",
     "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:6dqwcno63e7jsrgjj3rdcbtm/bafkreihhxqlj4tnkr6zhrexqe2ajfsdev3ouyp2nbp5d7l5tdtwumcpxgu"
   },
-  "updated_at": "2026-12-25T06:29:39Z",
+  "updated_at": "2026-12-26T06:16:02Z",
   "posts": [
+    {
+      "uri": "at://did:plc:6dqwcno63e7jsrgjj3rdcbtm/app.bsky.feed.post/3n5kgmf4jic2l",
+      "cid": "bafyreih5j4iq2hvhbemgtdoufctsft27v7dp3iarbjqrqvhcwtyqrr52xy",
+      "url": "https://bsky.app/profile/did:plc:6dqwcno63e7jsrgjj3rdcbtm/post/3n5kgmf4jic2l",
+      "record": {
+        "$type": "app.bsky.feed.post",
+        "createdAt": "2026-12-26T05:59:27.722Z",
+        "langs": [
+          "en"
+        ],
+        "reply": {
+          "parent": {
+            "cid": "bafyreif3vvfdexvfsqwga4tmse7kw24x6ihlrdwara4fs4olijendobc4q",
+            "uri": "at://did:plc:tb2jh5gnqq2ekn4sva6r5ubl/app.bsky.feed.post/3n5kdjixsl224"
+          },
+          "root": {
+            "cid": "bafyreig3ziotsahbtz6glst7yyrjscjgs53ve6fptxbkm4ccsp6263bzym",
+            "uri": "at://did:plc:my4qkprj3lwq7ly6c44q5xfp/app.bsky.feed.post/3n5kdbyspps2s"
+          }
+        },
+        "text": "その節はどうも"
+      }
+    },
+    {
+      "uri": "at://did:plc:6dqwcno63e7jsrgjj3rdcbtm/app.bsky.feed.post/3n5jjf2k3dc2u",
+      "cid": "bafyreigyqnu562afyboh2th7jh65qqvvq6pibi6nyyda5k5yr7g5wjujla",
+      "url": "https://bsky.app/profile/did:plc:6dqwcno63e7jsrgjj3rdcbtm/post/3n5jjf2k3dc2u",
+      "record": {
+        "$type": "app.bsky.feed.post",
+        "createdAt": "2026-12-25T21:16:23.240Z",
+        "facets": [
+          {
+            "features": [
+              {
+                "$type": "app.bsky.richtext.facet#tag",
+                "tag": "PonPonPain"
+              }
+            ],
+            "index": {
+              "byteEnd": 11,
+              "byteStart": 0
+            }
+          }
+        ],
+        "langs": [
+          "en"
+        ],
+        "text": "#PonPonPain で目が覚めた。珍しい。"
+      }
+    },
+    {
+      "uri": "at://did:plc:6dqwcno63e7jsrgjj3rdcbtm/app.bsky.feed.post/3n5iie4qnqs2w",
+      "cid": "bafyreifb5r6zldix7pbs53tjdetfrhduk7epq6h2scfnxff63zg5eeo2ky",
+      "url": "https://bsky.app/profile/did:plc:6dqwcno63e7jsrgjj3rdcbtm/post/3n5iie4qnqs2w",
+      "record": {
+        "$type": "app.bsky.feed.post",
+        "createdAt": "2026-12-25T11:25:18.520Z",
+        "embed": {
+          "$type": "app.bsky.embed.external",
+          "external": {
+            "description": "神奈川県相模原市のお礼の品や地域情報を紹介。お礼の品や地域情報が満載のふるさと納税No.1サイト「ふるさとチョイス」なら、地域の魅力を知ったうえで、あなたが応援したい地域に簡単・便利にふるさと納税で寄付ができます。",
+            "thumb": {
+              "$type": "blob",
+              "ref": {
+                "$link": "bafkreifgnyrltulzpilone5iwwoiyqlvqhbbyevokqmslo7nk5s7zyjuh4"
+              },
+              "mimeType": "image/jpeg",
+              "size": 130029
+            },
+            "title": "論理ゲートから創る自作CPU 学習キット TTM3（書籍付き） - 神奈川県相模原市｜ふるさとチョイス - ふるさと納税サイト",
+            "uri": "https://www.furusato-tax.jp/product/detail/14150/7291807"
+          }
+        },
+        "facets": [
+          {
+            "features": [
+              {
+                "$type": "app.bsky.richtext.facet#link",
+                "uri": "https://www.furusato-tax.jp/product/detail/14150/7291807"
+              }
+            ],
+            "index": {
+              "byteEnd": 35,
+              "byteStart": 0
+            }
+          }
+        ],
+        "langs": [
+          "en"
+        ],
+        "reply": {
+          "parent": {
+            "cid": "bafyreifwyfthgnpc4qaslrebilrinnmk7ssgbum3lbmwaykrdwyzwyfhdm",
+            "uri": "at://did:plc:4ippg4cmetqpx4ynfwyi7lop/app.bsky.feed.post/3n5ifoedckc2i"
+          },
+          "root": {
+            "cid": "bafyreifwyfthgnpc4qaslrebilrinnmk7ssgbum3lbmwaykrdwyzwyfhdm",
+            "uri": "at://did:plc:4ippg4cmetqpx4ynfwyi7lop/app.bsky.feed.post/3n5ifoedckc2i"
+          }
+        },
+        "text": "www.furusato-tax.jp/product/deta..."
+      },
+      "embed": {
+        "external": {
+          "uri": "https://www.furusato-tax.jp/product/detail/14150/7291807",
+          "title": "論理ゲートから創る自作CPU 学習キット TTM3（書籍付き） - 神奈川県相模原市｜ふるさとチョイス - ふるさと納税サイト",
+          "description": "神奈川県相模原市のお礼の品や地域情報を紹介。お礼の品や地域情報が満載のふるさと納税No.1サイト「ふるさとチョイス」なら、地域の魅力を知ったうえで、あなたが応援したい地域に簡単・便利にふるさと納税で寄付ができます。",
+          "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:6dqwcno63e7jsrgjj3rdcbtm/bafkreifgnyrltulzpilone5iwwoiyqlvqhbbyevokqmslo7nk5s7zyjuh4"
+        },
+        "$type": "app.bsky.embed.external#view"
+      }
+    },
+    {
+      "uri": "at://did:plc:6dqwcno63e7jsrgjj3rdcbtm/app.bsky.feed.post/3n5iiaay5gc2w",
+      "cid": "bafyreid6yyd4xey66q5rrnslwugegv2ct4zt6ggu2rjcvkrfjjsdqprcem",
+      "url": "https://bsky.app/profile/did:plc:6dqwcno63e7jsrgjj3rdcbtm/post/3n5iiaay5gc2w",
+      "record": {
+        "$type": "app.bsky.feed.post",
+        "createdAt": "2026-12-25T11:23:08.733Z",
+        "langs": [
+          "en"
+        ],
+        "text": "実名アカウントで定期的に金欠アピールをしておくことで、トクリュウが強盗先を選ぶ際に使うAIに「襲っても金がなさそう」と判定させるライフハック。"
+      }
+    },
+    {
+      "uri": "at://did:plc:6dqwcno63e7jsrgjj3rdcbtm/app.bsky.feed.post/3n5i6cq6gdk2g",
+      "cid": "bafyreidk4rb4jmw5sqp5qzzhubk34dmhzhevbjchlacpj2wnxgrxazzooy",
+      "url": "https://bsky.app/profile/did:plc:6dqwcno63e7jsrgjj3rdcbtm/post/3n5i6cq6gdk2g",
+      "record": {
+        "$type": "app.bsky.feed.post",
+        "createdAt": "2026-12-25T08:25:34.367Z",
+        "langs": [
+          "en"
+        ],
+        "text": "RiJ観てると今年も生きたな〜と思う（まだ観れてない）"
+      }
+    },
+    {
+      "uri": "at://did:plc:6dqwcno63e7jsrgjj3rdcbtm/app.bsky.feed.post/3n5i5xltskc2g",
+      "cid": "bafyreia3xj3xsvyxjbgkqdvodxm56bvn7fhtpwoydf7fd7zps56o44iqgu",
+      "url": "https://bsky.app/profile/did:plc:6dqwcno63e7jsrgjj3rdcbtm/post/3n5i5xltskc2g",
+      "record": {
+        "$type": "app.bsky.feed.post",
+        "createdAt": "2026-12-25T08:19:20.721Z",
+        "facets": [
+          {
+            "features": [
+              {
+                "$type": "app.bsky.richtext.facet#tag",
+                "tag": "RTAinJapan"
+              }
+            ],
+            "index": {
+              "byteEnd": 36,
+              "byteStart": 25
+            }
+          }
+        ],
+        "langs": [
+          "en"
+        ],
+        "text": "RiJはじまってる！ #RTAinJapan"
+      }
+    },
     {
       "uri": "at://did:plc:6dqwcno63e7jsrgjj3rdcbtm/app.bsky.feed.post/3n5hl6zlbo22x",
       "cid": "bafyreiaw2gjrsv7yvlzxewtvlrqj4mgtrgfla4xyao476ed7ypzayirw2m",
