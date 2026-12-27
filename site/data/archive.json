@@ -7,8 +7,231 @@
     "description": "かいのきかえで です。同人サークルUNVALANCE代表/音屋/DTM/東方/LifeHack/UT(OB)/陸路世界一周済/1988",
     "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:6dqwcno63e7jsrgjj3rdcbtm/bafkreihhxqlj4tnkr6zhrexqe2ajfsdev3ouyp2nbp5d7l5tdtwumcpxgu"
   },
-  "updated_at": "2026-12-26T06:16:02Z",
+  "updated_at": "2026-12-27T06:02:47Z",
   "posts": [
+    {
+      "uri": "at://did:plc:6dqwcno63e7jsrgjj3rdcbtm/app.bsky.feed.post/3n5mwgimccs26",
+      "cid": "bafyreifk6ljqbnrsymm7w7hu6yynifhnvy7oadwjff73esipou5sqkzjia",
+      "url": "https://bsky.app/profile/did:plc:6dqwcno63e7jsrgjj3rdcbtm/post/3n5mwgimccs26",
+      "record": {
+        "$type": "app.bsky.feed.post",
+        "createdAt": "2026-12-27T05:47:49.408Z",
+        "embed": {
+          "$type": "app.bsky.embed.external",
+          "external": {
+            "description": "YouTube video",
+            "title": "",
+            "uri": "https://www.youtube.com/live/PZQzRdC87wU"
+          }
+        },
+        "facets": [
+          {
+            "features": [
+              {
+                "$type": "app.bsky.richtext.facet#link",
+                "uri": "https://www.youtube.com/live/PZQzRdC87wU"
+              }
+            ],
+            "index": {
+              "byteEnd": 116,
+              "byteStart": 85
+            }
+          }
+        ],
+        "langs": [
+          "ja"
+        ],
+        "text": "【ネタバレ注意】 Outer Wilds - The Stranger They Are (Mod) 実況プレイ3\n\nwww.youtube.com/live/PZQzRdC..."
+      },
+      "embed": {
+        "external": {
+          "uri": "https://www.youtube.com/live/PZQzRdC87wU",
+          "title": "",
+          "description": "YouTube video"
+        },
+        "$type": "app.bsky.embed.external#view"
+      }
+    },
+    {
+      "uri": "at://did:plc:6dqwcno63e7jsrgjj3rdcbtm/app.bsky.feed.post/3n5mpfz75ss2v",
+      "cid": "bafyreibnaprc27w5ef43bmgr46jh2wp7xko273fynu6fijh64eum6lkqpq",
+      "url": "https://bsky.app/profile/did:plc:6dqwcno63e7jsrgjj3rdcbtm/post/3n5mpfz75ss2v",
+      "record": {
+        "$type": "app.bsky.feed.post",
+        "createdAt": "2026-12-27T03:42:17.055Z",
+        "embed": {
+          "$type": "app.bsky.embed.external",
+          "external": {
+            "description": "Outer Wilds の Mod である The Stranger They Are を実況プレイします。",
+            "thumb": {
+              "$type": "blob",
+              "ref": {
+                "$link": "bafkreicv2ffrwjywdo3z6ke27dsdncrnfmpyvk3g3vf7hbgqmjxw3tqbzq"
+              },
+              "mimeType": "image/jpeg",
+              "size": 72317
+            },
+            "title": "【ネタバレ注意】 Outer Wilds - The Stranger They Are (Mod) 実況プレイ2",
+            "uri": "https://www.youtube.com/live/GpCeN5o4WFI"
+          }
+        },
+        "facets": [
+          {
+            "features": [
+              {
+                "$type": "app.bsky.richtext.facet#link",
+                "uri": "https://www.youtube.com/live/GpCeN5o4WFI"
+              }
+            ],
+            "index": {
+              "byteEnd": 31,
+              "byteStart": 0
+            }
+          }
+        ],
+        "langs": [
+          "ja"
+        ],
+        "text": "www.youtube.com/live/GpCeN5o..."
+      },
+      "embed": {
+        "external": {
+          "uri": "https://www.youtube.com/live/GpCeN5o4WFI",
+          "title": "【ネタバレ注意】 Outer Wilds - The Stranger They Are (Mod) 実況プレイ2",
+          "description": "Outer Wilds の Mod である The Stranger They Are を実況プレイします。",
+          "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:6dqwcno63e7jsrgjj3rdcbtm/bafkreicv2ffrwjywdo3z6ke27dsdncrnfmpyvk3g3vf7hbgqmjxw3tqbzq"
+        },
+        "$type": "app.bsky.embed.external#view"
+      }
+    },
+    {
+      "uri": "at://did:plc:6dqwcno63e7jsrgjj3rdcbtm/app.bsky.feed.post/3n5mnfnfij22m",
+      "cid": "bafyreihbxobhmhezhcvdenspyixlnpkp5qtvjat3dmrqqusng7jgkpg5wq",
+      "url": "https://bsky.app/profile/did:plc:6dqwcno63e7jsrgjj3rdcbtm/post/3n5mnfnfij22m",
+      "record": {
+        "$type": "app.bsky.feed.post",
+        "createdAt": "2026-12-27T03:06:17.197Z",
+        "facets": [
+          {
+            "features": [
+              {
+                "$type": "app.bsky.richtext.facet#tag",
+                "tag": "RTAinJapan"
+              }
+            ],
+            "index": {
+              "byteEnd": 201,
+              "byteStart": 190
+            }
+          }
+        ],
+        "langs": [
+          "en"
+        ],
+        "text": "そもそもチャリティーイベントで1週間連続24時間配信ってのが頭おかしいので機材トラブルがあるのがむしろ当然って感じ。応援してます。 #RTAinJapan"
+      }
+    },
+    {
+      "uri": "at://did:plc:6dqwcno63e7jsrgjj3rdcbtm/app.bsky.feed.post/3n5mn452urc2m",
+      "cid": "bafyreifmo56ybu54hjslux3yjx76jqtppsj7wfd6xfn7qvz7tjgcbt72e4",
+      "url": "https://bsky.app/profile/did:plc:6dqwcno63e7jsrgjj3rdcbtm/post/3n5mn452urc2m",
+      "record": {
+        "$type": "app.bsky.feed.post",
+        "createdAt": "2026-12-27T03:00:58.080Z",
+        "langs": [
+          "en"
+        ],
+        "reply": {
+          "parent": {
+            "cid": "bafyreig2p2zo2xfhmm6axtp62fnellqev56ywttikfiaflhy67ctee3ebi",
+            "uri": "at://did:plc:6dqwcno63e7jsrgjj3rdcbtm/app.bsky.feed.post/3n5mk6snotc2s"
+          },
+          "root": {
+            "cid": "bafyreig2p2zo2xfhmm6axtp62fnellqev56ywttikfiaflhy67ctee3ebi",
+            "uri": "at://did:plc:6dqwcno63e7jsrgjj3rdcbtm/app.bsky.feed.post/3n5mk6snotc2s"
+          }
+        },
+        "text": "音量バランス完全に間違ってる。ごめんなさい……。"
+      }
+    },
+    {
+      "uri": "at://did:plc:6dqwcno63e7jsrgjj3rdcbtm/app.bsky.feed.post/3n5mk6snotc2s",
+      "cid": "bafyreig2p2zo2xfhmm6axtp62fnellqev56ywttikfiaflhy67ctee3ebi",
+      "url": "https://bsky.app/profile/did:plc:6dqwcno63e7jsrgjj3rdcbtm/post/3n5mk6snotc2s",
+      "record": {
+        "$type": "app.bsky.feed.post",
+        "createdAt": "2026-12-27T02:08:46.600Z",
+        "embed": {
+          "$type": "app.bsky.embed.external",
+          "external": {
+            "description": "YouTube video by Kaede Kainoki",
+            "thumb": {
+              "$type": "blob",
+              "ref": {
+                "$link": "bafkreicv2ffrwjywdo3z6ke27dsdncrnfmpyvk3g3vf7hbgqmjxw3tqbzq"
+              },
+              "mimeType": "image/jpeg",
+              "size": 72317
+            },
+            "title": "【ネタバレ注意】 Outer Wilds - The Stranger They Are (Mod) 実況プレイ1",
+            "uri": "https://www.youtube.com/live/BdDCfzfKHPE"
+          }
+        },
+        "facets": [
+          {
+            "features": [
+              {
+                "$type": "app.bsky.richtext.facet#link",
+                "uri": "https://www.youtube.com/live/BdDCfzfKHPE"
+              }
+            ],
+            "index": {
+              "byteEnd": 31,
+              "byteStart": 0
+            }
+          }
+        ],
+        "langs": [
+          "ja"
+        ],
+        "text": "www.youtube.com/live/BdDCfzf..."
+      },
+      "embed": {
+        "external": {
+          "uri": "https://www.youtube.com/live/BdDCfzfKHPE",
+          "title": "【ネタバレ注意】 Outer Wilds - The Stranger They Are (Mod) 実況プレイ1",
+          "description": "YouTube video by Kaede Kainoki",
+          "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:6dqwcno63e7jsrgjj3rdcbtm/bafkreicv2ffrwjywdo3z6ke27dsdncrnfmpyvk3g3vf7hbgqmjxw3tqbzq"
+        },
+        "$type": "app.bsky.embed.external#view"
+      }
+    },
+    {
+      "uri": "at://did:plc:6dqwcno63e7jsrgjj3rdcbtm/app.bsky.feed.post/3n5l7ra35ns2l",
+      "cid": "bafyreig5m6glbzmo2oqdcdd6asmsfv5i6o4gnem6jk36zmww3dpfdszrgu",
+      "url": "https://bsky.app/profile/did:plc:6dqwcno63e7jsrgjj3rdcbtm/post/3n5l7ra35ns2l",
+      "record": {
+        "$type": "app.bsky.feed.post",
+        "createdAt": "2026-12-26T13:29:33.755Z",
+        "langs": [
+          "en"
+        ],
+        "text": "やっとクリスマス感が出てきた。"
+      }
+    },
+    {
+      "uri": "at://did:plc:6dqwcno63e7jsrgjj3rdcbtm/app.bsky.feed.post/3n5klnjedms2l",
+      "cid": "bafyreidhnfwwiqghuuqtdldviwshxqcfpks7zznb423267bkgfwxfve64i",
+      "url": "https://bsky.app/profile/did:plc:6dqwcno63e7jsrgjj3rdcbtm/post/3n5klnjedms2l",
+      "record": {
+        "$type": "app.bsky.feed.post",
+        "createdAt": "2026-12-26T07:29:34.439Z",
+        "langs": [
+          "en"
+        ],
+        "text": "homicide 殺人《一般的な語で殺意の有無を問わない》\nmurder 謀殺《殺意のある殺人》\nmanslaughter 故殺《殺意がなくて人を殺害すること》\n（新英和大辞典）\n\n知らなかった。"
+      }
+    },
     {
       "uri": "at://did:plc:6dqwcno63e7jsrgjj3rdcbtm/app.bsky.feed.post/3n5kgmf4jic2l",
       "cid": "bafyreih5j4iq2hvhbemgtdoufctsft27v7dp3iarbjqrqvhcwtyqrr52xy",
