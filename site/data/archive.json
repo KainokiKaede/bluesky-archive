@@ -7,8 +7,73 @@
     "description": "かいのきかえで です。同人サークルUNVALANCE代表/音屋/DTM/東方/LifeHack/UT(OB)/陸路世界一周済/1988",
     "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:6dqwcno63e7jsrgjj3rdcbtm/bafkreihhxqlj4tnkr6zhrexqe2ajfsdev3ouyp2nbp5d7l5tdtwumcpxgu"
   },
-  "updated_at": "2026-12-27T06:02:47Z",
+  "updated_at": "2026-12-28T06:58:43Z",
   "posts": [
+    {
+      "uri": "at://did:plc:6dqwcno63e7jsrgjj3rdcbtm/app.bsky.feed.post/3n5nsnhbpw223",
+      "cid": "bafyreienoyjneoqwzniyo72obtwqpwjvueptngx4gmm5xxjeyalfakaxne",
+      "url": "https://bsky.app/profile/did:plc:6dqwcno63e7jsrgjj3rdcbtm/post/3n5nsnhbpw223",
+      "record": {
+        "$type": "app.bsky.feed.post",
+        "createdAt": "2026-12-27T14:12:47.664Z",
+        "langs": [
+          "ja"
+        ],
+        "text": "激ヤバ Mod じゃん！"
+      }
+    },
+    {
+      "uri": "at://did:plc:6dqwcno63e7jsrgjj3rdcbtm/app.bsky.feed.post/3n5ngknqdgc23",
+      "cid": "bafyreidv3gn5vgeqydome7t6la7yb6sgzcws3d4ijot4aoy3tdaqvwoa2m",
+      "url": "https://bsky.app/profile/did:plc:6dqwcno63e7jsrgjj3rdcbtm/post/3n5ngknqdgc23",
+      "record": {
+        "$type": "app.bsky.feed.post",
+        "createdAt": "2026-12-27T10:36:28.869Z",
+        "embed": {
+          "$type": "app.bsky.embed.external",
+          "external": {
+            "description": "Outer Wilds の Mod である The Stranger They Are を実況プレイします。",
+            "thumb": {
+              "$type": "blob",
+              "ref": {
+                "$link": "bafkreicv2ffrwjywdo3z6ke27dsdncrnfmpyvk3g3vf7hbgqmjxw3tqbzq"
+              },
+              "mimeType": "image/jpeg",
+              "size": 72317
+            },
+            "title": "【ネタバレ注意】 Outer Wilds - The Stranger They Are (Mod) 実況プレイ4",
+            "uri": "https://youtube.com/live/yqRC7nl70co"
+          }
+        },
+        "facets": [
+          {
+            "features": [
+              {
+                "$type": "app.bsky.richtext.facet#link",
+                "uri": "https://youtube.com/live/yqRC7nl70co"
+              }
+            ],
+            "index": {
+              "byteEnd": 112,
+              "byteStart": 85
+            }
+          }
+        ],
+        "langs": [
+          "ja"
+        ],
+        "text": "【ネタバレ注意】 Outer Wilds - The Stranger They Are (Mod) 実況プレイ4\n\nyoutube.com/live/yqRC7nl..."
+      },
+      "embed": {
+        "external": {
+          "uri": "https://youtube.com/live/yqRC7nl70co",
+          "title": "【ネタバレ注意】 Outer Wilds - The Stranger They Are (Mod) 実況プレイ4",
+          "description": "Outer Wilds の Mod である The Stranger They Are を実況プレイします。",
+          "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:6dqwcno63e7jsrgjj3rdcbtm/bafkreicv2ffrwjywdo3z6ke27dsdncrnfmpyvk3g3vf7hbgqmjxw3tqbzq"
+        },
+        "$type": "app.bsky.embed.external#view"
+      }
+    },
     {
       "uri": "at://did:plc:6dqwcno63e7jsrgjj3rdcbtm/app.bsky.feed.post/3n5mwgimccs26",
       "cid": "bafyreifk6ljqbnrsymm7w7hu6yynifhnvy7oadwjff73esipou5sqkzjia",
