@@ -7,8 +7,662 @@
     "description": "かいのきかえで です。同人サークルUNVALANCE代表/音屋/DTM/東方/LifeHack/UT(OB)/陸路世界一周済/1988",
     "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:6dqwcno63e7jsrgjj3rdcbtm/bafkreihhxqlj4tnkr6zhrexqe2ajfsdev3ouyp2nbp5d7l5tdtwumcpxgu"
   },
-  "updated_at": "2026-12-28T06:58:43Z",
+  "updated_at": "2026-12-29T07:25:40Z",
   "posts": [
+    {
+      "uri": "at://did:plc:6dqwcno63e7jsrgjj3rdcbtm/app.bsky.feed.post/3n5ry2bv2d22m",
+      "cid": "bafyreicnniqneb2fceusj2abcguypuntiwpqo5qwps6whkcdmvvj3dyg3a",
+      "url": "https://bsky.app/profile/did:plc:6dqwcno63e7jsrgjj3rdcbtm/post/3n5ry2bv2d22m",
+      "record": {
+        "$type": "app.bsky.feed.post",
+        "createdAt": "2026-12-29T06:00:05.877Z",
+        "langs": [
+          "ja"
+        ],
+        "reply": {
+          "parent": {
+            "cid": "bafyreieopjpzb4qk5tt56op2v6bbmhauc4hklahqqkxzbpqwrz2jgi2wfm",
+            "uri": "at://did:plc:mk3vvdze2qkgh5w4uyhkwmni/app.bsky.feed.post/3n5rxxbjqck24"
+          },
+          "root": {
+            "cid": "bafyreihnifdfytcb6ap7qcuuruvkm2qg5zkutcx7vsspbpbpewc27pvenq",
+            "uri": "at://did:plc:6dqwcno63e7jsrgjj3rdcbtm/app.bsky.feed.post/3n5rxtzrhbs2m"
+          }
+        },
+        "text": "✌️"
+      }
+    },
+    {
+      "uri": "at://did:plc:6dqwcno63e7jsrgjj3rdcbtm/app.bsky.feed.post/3n5rxtzrhbs2m",
+      "cid": "bafyreihnifdfytcb6ap7qcuuruvkm2qg5zkutcx7vsspbpbpewc27pvenq",
+      "url": "https://bsky.app/profile/did:plc:6dqwcno63e7jsrgjj3rdcbtm/post/3n5rxtzrhbs2m",
+      "record": {
+        "$type": "app.bsky.feed.post",
+        "createdAt": "2026-12-29T05:56:36.044Z",
+        "langs": [
+          "ja"
+        ],
+        "text": "納"
+      }
+    },
+    {
+      "uri": "at://did:plc:6dqwcno63e7jsrgjj3rdcbtm/app.bsky.feed.post/3n5rp4yl76s2m",
+      "cid": "bafyreiey545wa4x2iuk6lb4ufwfh274j2awhsatuhowry4knge6qx2tpke",
+      "url": "https://bsky.app/profile/did:plc:6dqwcno63e7jsrgjj3rdcbtm/post/3n5rp4yl76s2m",
+      "record": {
+        "$type": "app.bsky.feed.post",
+        "createdAt": "2026-12-29T03:20:33.102Z",
+        "langs": [
+          "ja"
+        ],
+        "text": "令和のトレンドはかぐや完売"
+      }
+    },
+    {
+      "uri": "at://did:plc:6dqwcno63e7jsrgjj3rdcbtm/app.bsky.feed.post/3n5rn3tq4es2s",
+      "cid": "bafyreian4of6ugemh7czckwu6bxxznkgimbaivbxqslx3vtqsovckocd5y",
+      "url": "https://bsky.app/profile/did:plc:6dqwcno63e7jsrgjj3rdcbtm/post/3n5rn3tq4es2s",
+      "record": {
+        "$type": "app.bsky.feed.post",
+        "createdAt": "2026-12-29T02:44:06.984Z",
+        "langs": [
+          "en"
+        ],
+        "text": "たしかに家みたいなサイズのスーツケース持って移動してる旅行者さんいるよね……。そういう人むけか。"
+      }
+    },
+    {
+      "uri": "at://did:plc:6dqwcno63e7jsrgjj3rdcbtm/app.bsky.feed.post/3n5rn2cmei22s",
+      "cid": "bafyreienncunzqxeolg3jsqv6m3hfsvueke3jhilahtilchtpvm4aj4viq",
+      "url": "https://bsky.app/profile/did:plc:6dqwcno63e7jsrgjj3rdcbtm/post/3n5rn2cmei22s",
+      "record": {
+        "$type": "app.bsky.feed.post",
+        "createdAt": "2026-12-29T02:43:15.480Z",
+        "langs": [
+          "en"
+        ],
+        "text": "東海道新幹線、特大荷物を持ち込むにはスペースの予約が必要ってことで持ち込みを躊躇していたんだが、ここでいう「特大荷物」の定義って3辺合計160cm超なのか。そんなデカい荷物持ってないわ！"
+      }
+    },
+    {
+      "uri": "at://did:plc:6dqwcno63e7jsrgjj3rdcbtm/app.bsky.feed.post/3n5rbfh5eb22f",
+      "cid": "bafyreihuxiwwg56rxrjucvtlet5xbibxqpibhl7yzvs4riv4643yunl2kq",
+      "url": "https://bsky.app/profile/did:plc:6dqwcno63e7jsrgjj3rdcbtm/post/3n5rbfh5eb22f",
+      "record": {
+        "$type": "app.bsky.feed.post",
+        "createdAt": "2026-12-28T23:14:44.427Z",
+        "langs": [
+          "en"
+        ],
+        "text": "むにゃこむにゃお"
+      }
+    },
+    {
+      "uri": "at://did:plc:6dqwcno63e7jsrgjj3rdcbtm/app.bsky.feed.post/3n5qh75fzf22q",
+      "cid": "bafyreigghfdqd6g6hmb3vhqhmnppjmytnk5pzk377bp4n4g7rkscaeeib4",
+      "url": "https://bsky.app/profile/did:plc:6dqwcno63e7jsrgjj3rdcbtm/post/3n5qh75fzf22q",
+      "record": {
+        "$type": "app.bsky.feed.post",
+        "createdAt": "2026-12-28T15:25:55.613Z",
+        "langs": [
+          "ja"
+        ],
+        "text": "いやーいいものを見た。"
+      }
+    },
+    {
+      "uri": "at://did:plc:6dqwcno63e7jsrgjj3rdcbtm/app.bsky.feed.post/3n5qh3sii4s2q",
+      "cid": "bafyreihyxfgxnnce3bgwud7qwbr4ailtqilaswbo75dmo2jasce4e4l25u",
+      "url": "https://bsky.app/profile/did:plc:6dqwcno63e7jsrgjj3rdcbtm/post/3n5qh3sii4s2q",
+      "record": {
+        "$type": "app.bsky.feed.post",
+        "createdAt": "2026-12-28T15:24:03.496Z",
+        "facets": [
+          {
+            "features": [
+              {
+                "$type": "app.bsky.richtext.facet#tag",
+                "tag": "RTAinJapan"
+              }
+            ],
+            "index": {
+              "byteEnd": 199,
+              "byteStart": 188
+            }
+          }
+        ],
+        "langs": [
+          "ja"
+        ],
+        "text": "流れるようにBGMとしてハルトマンの妖怪少女を再生させるこいしちゃんクラスタの鑑。Lunaの配信だとこいしちゃん出てこないからね……。 #RTAinJapan"
+      }
+    },
+    {
+      "uri": "at://did:plc:6dqwcno63e7jsrgjj3rdcbtm/app.bsky.feed.post/3n5qh26wlas2q",
+      "cid": "bafyreibirlau4kzmgh25mnq5iaf2b752lb47lwgkkaijnspb2zayt6hq24",
+      "url": "https://bsky.app/profile/did:plc:6dqwcno63e7jsrgjj3rdcbtm/post/3n5qh26wlas2q",
+      "record": {
+        "$type": "app.bsky.feed.post",
+        "createdAt": "2026-12-28T15:23:09.432Z",
+        "facets": [
+          {
+            "features": [
+              {
+                "$type": "app.bsky.richtext.facet#tag",
+                "tag": "RTAinJapan"
+              }
+            ],
+            "index": {
+              "byteEnd": 58,
+              "byteStart": 47
+            }
+          }
+        ],
+        "langs": [
+          "ja"
+        ],
+        "text": "は？ こいしちゃんクラスタじゃん #RTAinJapan"
+      }
+    },
+    {
+      "uri": "at://did:plc:6dqwcno63e7jsrgjj3rdcbtm/app.bsky.feed.post/3n5qgylzfhk2q",
+      "cid": "bafyreihx6j6mof5ibzn7sexzsmcs5i762yd6sbrenbbwk4vaujw3dwkave",
+      "url": "https://bsky.app/profile/did:plc:6dqwcno63e7jsrgjj3rdcbtm/post/3n5qgylzfhk2q",
+      "record": {
+        "$type": "app.bsky.feed.post",
+        "createdAt": "2026-12-28T15:22:16.047Z",
+        "facets": [
+          {
+            "features": [
+              {
+                "$type": "app.bsky.richtext.facet#tag",
+                "tag": "RTAinJapan"
+              }
+            ],
+            "index": {
+              "byteEnd": 105,
+              "byteStart": 94
+            }
+          }
+        ],
+        "langs": [
+          "ja"
+        ],
+        "text": "そもそもがすごいんだけれど、本番でこれができるのは本当にすごい #RTAinJapan"
+      }
+    },
+    {
+      "uri": "at://did:plc:6dqwcno63e7jsrgjj3rdcbtm/app.bsky.feed.post/3n5qguqjbos2m",
+      "cid": "bafyreignujxetp2ooibt7asdxuxz7ow7i3xzd6pvbyzmwsjvdbibzf2is4",
+      "url": "https://bsky.app/profile/did:plc:6dqwcno63e7jsrgjj3rdcbtm/post/3n5qguqjbos2m",
+      "record": {
+        "$type": "app.bsky.feed.post",
+        "createdAt": "2026-12-28T15:20:06.544Z",
+        "facets": [
+          {
+            "features": [
+              {
+                "$type": "app.bsky.richtext.facet#tag",
+                "tag": "RTAinJapan"
+              }
+            ],
+            "index": {
+              "byteEnd": 15,
+              "byteStart": 4
+            }
+          }
+        ],
+        "langs": [
+          "ja"
+        ],
+        "text": "GG! #RTAinJapan"
+      }
+    },
+    {
+      "uri": "at://did:plc:6dqwcno63e7jsrgjj3rdcbtm/app.bsky.feed.post/3n5qguciu3c2m",
+      "cid": "bafyreihaxjnscaxikl5oqkztvexn3vgqphnidqdtx2cu4hr7qyln2pif3m",
+      "url": "https://bsky.app/profile/did:plc:6dqwcno63e7jsrgjj3rdcbtm/post/3n5qguciu3c2m",
+      "record": {
+        "$type": "app.bsky.feed.post",
+        "createdAt": "2026-12-28T15:19:51.850Z",
+        "facets": [
+          {
+            "features": [
+              {
+                "$type": "app.bsky.richtext.facet#tag",
+                "tag": "RTAinJapan"
+              }
+            ],
+            "index": {
+              "byteEnd": 69,
+              "byteStart": 58
+            }
+          }
+        ],
+        "langs": [
+          "ja"
+        ],
+        "text": "いやーやっぱり空のスペカは迫力あるよな #RTAinJapan"
+      }
+    },
+    {
+      "uri": "at://did:plc:6dqwcno63e7jsrgjj3rdcbtm/app.bsky.feed.post/3n5qgqm5pm22r",
+      "cid": "bafyreifdvacimcgjdkbrwzgwol5s6wpmgyrg4xot2brnkxuj5wwiftuxfy",
+      "url": "https://bsky.app/profile/did:plc:6dqwcno63e7jsrgjj3rdcbtm/post/3n5qgqm5pm22r",
+      "record": {
+        "$type": "app.bsky.feed.post",
+        "createdAt": "2026-12-28T15:17:47.752Z",
+        "facets": [
+          {
+            "features": [
+              {
+                "$type": "app.bsky.richtext.facet#tag",
+                "tag": "RTAinJapan"
+              }
+            ],
+            "index": {
+              "byteEnd": 39,
+              "byteStart": 28
+            }
+          }
+        ],
+        "langs": [
+          "ja"
+        ],
+        "text": "ペタフレア取ったぁ #RTAinJapan"
+      }
+    },
+    {
+      "uri": "at://did:plc:6dqwcno63e7jsrgjj3rdcbtm/app.bsky.feed.post/3n5qgkcp6k22r",
+      "cid": "bafyreihmx4wzcfyebokwmkgnmyejxtu75c5ijixllmwahhndibay6opbri",
+      "url": "https://bsky.app/profile/did:plc:6dqwcno63e7jsrgjj3rdcbtm/post/3n5qgkcp6k22r",
+      "record": {
+        "$type": "app.bsky.feed.post",
+        "createdAt": "2026-12-28T15:14:16.512Z",
+        "facets": [
+          {
+            "features": [
+              {
+                "$type": "app.bsky.richtext.facet#tag",
+                "tag": "RTAinJapan"
+              }
+            ],
+            "index": {
+              "byteEnd": 153,
+              "byteStart": 142
+            }
+          }
+        ],
+        "langs": [
+          "ja"
+        ],
+        "text": "いやーどういう操作してるんだろ。ミリ秒単位でボタンを押す時間を調整できるってことなのかな……。 #RTAinJapan"
+      }
+    },
+    {
+      "uri": "at://did:plc:6dqwcno63e7jsrgjj3rdcbtm/app.bsky.feed.post/3n5qgbnrffc25",
+      "cid": "bafyreigrng6w3u3b4zjngl4g34wr3h2iaidnpl5jvlxcgfq36o6odytske",
+      "url": "https://bsky.app/profile/did:plc:6dqwcno63e7jsrgjj3rdcbtm/post/3n5qgbnrffc25",
+      "record": {
+        "$type": "app.bsky.feed.post",
+        "createdAt": "2026-12-28T15:09:26.129Z",
+        "facets": [
+          {
+            "features": [
+              {
+                "$type": "app.bsky.richtext.facet#tag",
+                "tag": "RTAinJapan"
+              }
+            ],
+            "index": {
+              "byteEnd": 27,
+              "byteStart": 16
+            }
+          }
+        ],
+        "langs": [
+          "ja"
+        ],
+        "text": "良面だ…… #RTAinJapan"
+      }
+    },
+    {
+      "uri": "at://did:plc:6dqwcno63e7jsrgjj3rdcbtm/app.bsky.feed.post/3n5qg54l7ns26",
+      "cid": "bafyreif7fg7xvbwdfe4mxcny4eodkq4midni7kbc4ecquujaaguim6csgi",
+      "url": "https://bsky.app/profile/did:plc:6dqwcno63e7jsrgjj3rdcbtm/post/3n5qg54l7ns26",
+      "record": {
+        "$type": "app.bsky.feed.post",
+        "createdAt": "2026-12-28T15:06:53.884Z",
+        "facets": [
+          {
+            "features": [
+              {
+                "$type": "app.bsky.richtext.facet#tag",
+                "tag": "RTAinJapan"
+              }
+            ],
+            "index": {
+              "byteEnd": 30,
+              "byteStart": 19
+            }
+          }
+        ],
+        "langs": [
+          "ja"
+        ],
+        "text": "廃獄ララバイ #RTAinJapan"
+      }
+    },
+    {
+      "uri": "at://did:plc:6dqwcno63e7jsrgjj3rdcbtm/app.bsky.feed.post/3n5qfwwh7rk2n",
+      "cid": "bafyreiaekrcy5b22bdxi6o2dfxhgwlcaezu3foaxffnvi4fdwi7jrhe3ni",
+      "url": "https://bsky.app/profile/did:plc:6dqwcno63e7jsrgjj3rdcbtm/post/3n5qfwwh7rk2n",
+      "record": {
+        "$type": "app.bsky.feed.post",
+        "createdAt": "2026-12-28T15:03:26.135Z",
+        "facets": [
+          {
+            "features": [
+              {
+                "$type": "app.bsky.richtext.facet#tag",
+                "tag": "RTAinJapan"
+              }
+            ],
+            "index": {
+              "byteEnd": 35,
+              "byteStart": 24
+            }
+          }
+        ],
+        "langs": [
+          "ja"
+        ],
+        "text": "あっ、11点の人だ #RTAinJapan"
+      }
+    },
+    {
+      "uri": "at://did:plc:6dqwcno63e7jsrgjj3rdcbtm/app.bsky.feed.post/3n5qfv2amfs2n",
+      "cid": "bafyreiabl3s66wrpqdcce544mnqxcwlvhemv3fnmkg5zf5fbqs3wq6vn5m",
+      "url": "https://bsky.app/profile/did:plc:6dqwcno63e7jsrgjj3rdcbtm/post/3n5qfv2amfs2n",
+      "record": {
+        "$type": "app.bsky.feed.post",
+        "createdAt": "2026-12-28T15:02:23.004Z",
+        "facets": [
+          {
+            "features": [
+              {
+                "$type": "app.bsky.richtext.facet#tag",
+                "tag": "RTAinJapan"
+              }
+            ],
+            "index": {
+              "byteEnd": 62,
+              "byteStart": 51
+            }
+          }
+        ],
+        "langs": [
+          "ja"
+        ],
+        "text": "20秒ほどで5億が10億になったな……。 #RTAinJapan"
+      }
+    },
+    {
+      "uri": "at://did:plc:6dqwcno63e7jsrgjj3rdcbtm/app.bsky.feed.post/3n5qfs7i52c2n",
+      "cid": "bafyreihislg4ytnyzv5blr7vxy5vp6afne2acigqo2voko4eex475l26p4",
+      "url": "https://bsky.app/profile/did:plc:6dqwcno63e7jsrgjj3rdcbtm/post/3n5qfs7i52c2n",
+      "record": {
+        "$type": "app.bsky.feed.post",
+        "createdAt": "2026-12-28T15:00:47.830Z",
+        "facets": [
+          {
+            "features": [
+              {
+                "$type": "app.bsky.richtext.facet#tag",
+                "tag": "RTAinJapan"
+              }
+            ],
+            "index": {
+              "byteEnd": 24,
+              "byteStart": 13
+            }
+          }
+        ],
+        "langs": [
+          "ja"
+        ],
+        "text": "にゃーん #RTAinJapan"
+      }
+    },
+    {
+      "uri": "at://did:plc:6dqwcno63e7jsrgjj3rdcbtm/app.bsky.feed.post/3n5qfljuooc2n",
+      "cid": "bafyreibpnbxsubxo3usvzbrlfue4vuoptz2cujv4irtrr2spgugfvuqsz4",
+      "url": "https://bsky.app/profile/did:plc:6dqwcno63e7jsrgjj3rdcbtm/post/3n5qfljuooc2n",
+      "record": {
+        "$type": "app.bsky.feed.post",
+        "createdAt": "2026-12-28T14:57:03.845Z",
+        "facets": [
+          {
+            "features": [
+              {
+                "$type": "app.bsky.richtext.facet#tag",
+                "tag": "RTAinJapan"
+              }
+            ],
+            "index": {
+              "byteEnd": 51,
+              "byteStart": 40
+            }
+          }
+        ],
+        "langs": [
+          "ja"
+        ],
+        "text": "怪力乱神って固定弾幕なんだ #RTAinJapan"
+      }
+    },
+    {
+      "uri": "at://did:plc:6dqwcno63e7jsrgjj3rdcbtm/app.bsky.feed.post/3n5qfiafzg22n",
+      "cid": "bafyreifvf4tdqzgf4hy3lkofzizmt4a6ziftqrx2svsd2lhfqgnnw7hdh4",
+      "url": "https://bsky.app/profile/did:plc:6dqwcno63e7jsrgjj3rdcbtm/post/3n5qfiafzg22n",
+      "record": {
+        "$type": "app.bsky.feed.post",
+        "createdAt": "2026-12-28T14:55:13.264Z",
+        "facets": [
+          {
+            "features": [
+              {
+                "$type": "app.bsky.richtext.facet#tag",
+                "tag": "RTAinJapan"
+              }
+            ],
+            "index": {
+              "byteEnd": 27,
+              "byteStart": 16
+            }
+          }
+        ],
+        "langs": [
+          "ja"
+        ],
+        "text": "助けては草 #RTAinJapan"
+      }
+    },
+    {
+      "uri": "at://did:plc:6dqwcno63e7jsrgjj3rdcbtm/app.bsky.feed.post/3n5qfbkalts27",
+      "cid": "bafyreibjf57hiuxdodljfgt6r6pk6kyv6sych547fdvd6hmfdxnbnlrtfy",
+      "url": "https://bsky.app/profile/did:plc:6dqwcno63e7jsrgjj3rdcbtm/post/3n5qfbkalts27",
+      "record": {
+        "$type": "app.bsky.feed.post",
+        "createdAt": "2026-12-28T14:51:28.691Z",
+        "facets": [
+          {
+            "features": [
+              {
+                "$type": "app.bsky.richtext.facet#tag",
+                "tag": "RTAinJapan"
+              }
+            ],
+            "index": {
+              "byteEnd": 51,
+              "byteStart": 40
+            }
+          }
+        ],
+        "langs": [
+          "ja"
+        ],
+        "text": "走者さんのテンションが良い #RTAinJapan"
+      }
+    },
+    {
+      "uri": "at://did:plc:6dqwcno63e7jsrgjj3rdcbtm/app.bsky.feed.post/3n5qf44qzhc2f",
+      "cid": "bafyreih6nuwpryk5tmmniwau7y7mhexdhja2zzmywulyrx4njoau4jwsqu",
+      "url": "https://bsky.app/profile/did:plc:6dqwcno63e7jsrgjj3rdcbtm/post/3n5qf44qzhc2f",
+      "record": {
+        "$type": "app.bsky.feed.post",
+        "createdAt": "2026-12-28T14:48:26.777Z",
+        "facets": [
+          {
+            "features": [
+              {
+                "$type": "app.bsky.richtext.facet#tag",
+                "tag": "RTAinJapan"
+              }
+            ],
+            "index": {
+              "byteEnd": 26,
+              "byteStart": 15
+            }
+          }
+        ],
+        "langs": [
+          "ja"
+        ],
+        "text": "PixelPerfect!? #RTAinJapan"
+      }
+    },
+    {
+      "uri": "at://did:plc:6dqwcno63e7jsrgjj3rdcbtm/app.bsky.feed.post/3n5qf3hkkjc2p",
+      "cid": "bafyreifp5b53ab26ho5izrcxadox7kkpoybsdvqdnaeegefenqwlqmzdzq",
+      "url": "https://bsky.app/profile/did:plc:6dqwcno63e7jsrgjj3rdcbtm/post/3n5qf3hkkjc2p",
+      "record": {
+        "$type": "app.bsky.feed.post",
+        "createdAt": "2026-12-28T14:48:04.546Z",
+        "facets": [
+          {
+            "features": [
+              {
+                "$type": "app.bsky.richtext.facet#tag",
+                "tag": "RTAinJapan"
+              }
+            ],
+            "index": {
+              "byteEnd": 49,
+              "byteStart": 38
+            }
+          }
+        ],
+        "langs": [
+          "ja"
+        ],
+        "text": "抜ける位置が全くわからん  #RTAinJapan"
+      }
+    },
+    {
+      "uri": "at://did:plc:6dqwcno63e7jsrgjj3rdcbtm/app.bsky.feed.post/3n5qezwskls2p",
+      "cid": "bafyreiadeizd7tzcxct6akziia7zoh5bqwuhlatob7ydfyte5kpdeesl34",
+      "url": "https://bsky.app/profile/did:plc:6dqwcno63e7jsrgjj3rdcbtm/post/3n5qezwskls2p",
+      "record": {
+        "$type": "app.bsky.feed.post",
+        "createdAt": "2026-12-28T14:47:13.428Z",
+        "facets": [
+          {
+            "features": [
+              {
+                "$type": "app.bsky.richtext.facet#tag",
+                "tag": "RTAinJapan"
+              }
+            ],
+            "index": {
+              "byteEnd": 46,
+              "byteStart": 35
+            }
+          }
+        ],
+        "langs": [
+          "ja"
+        ],
+        "text": "さっそくピチュっていく  #RTAinJapan"
+      }
+    },
+    {
+      "uri": "at://did:plc:6dqwcno63e7jsrgjj3rdcbtm/app.bsky.feed.post/3n5qez23z222h",
+      "cid": "bafyreiaglz4nq7eeautggydf3oi7xguhupmvgymrlb2gtos4uhmrzzocxa",
+      "url": "https://bsky.app/profile/did:plc:6dqwcno63e7jsrgjj3rdcbtm/post/3n5qez23z222h",
+      "record": {
+        "$type": "app.bsky.feed.post",
+        "createdAt": "2026-12-28T14:46:43.329Z",
+        "facets": [
+          {
+            "features": [
+              {
+                "$type": "app.bsky.richtext.facet#tag",
+                "tag": "RTAinJapan"
+              }
+            ],
+            "index": {
+              "byteEnd": 14,
+              "byteStart": 3
+            }
+          }
+        ],
+        "langs": [
+          "ja"
+        ],
+        "text": "GL #RTAinJapan"
+      }
+    },
+    {
+      "uri": "at://did:plc:6dqwcno63e7jsrgjj3rdcbtm/app.bsky.feed.post/3n5qeg64sdk2x",
+      "cid": "bafyreig7t4glqkiqo3u2geeytiacmifjztvhs4yimxlls2m4yqw32veko4",
+      "url": "https://bsky.app/profile/did:plc:6dqwcno63e7jsrgjj3rdcbtm/post/3n5qeg64sdk2x",
+      "record": {
+        "$type": "app.bsky.feed.post",
+        "createdAt": "2026-12-28T14:36:10.013Z",
+        "facets": [
+          {
+            "features": [
+              {
+                "$type": "app.bsky.richtext.facet#tag",
+                "tag": "RTAinJapan"
+              }
+            ],
+            "index": {
+              "byteEnd": 54,
+              "byteStart": 43
+            }
+          }
+        ],
+        "langs": [
+          "ja"
+        ],
+        "text": "なんとか地霊殿に間に合ったぞ #RTAinJapan"
+      }
+    },
+    {
+      "uri": "at://did:plc:6dqwcno63e7jsrgjj3rdcbtm/app.bsky.feed.post/3n5qdxrybrc2t",
+      "cid": "bafyreigczuwnmn7iculowihcbwmlyvf3szrjmd5rxynxcml5m2rqmlqjte",
+      "url": "https://bsky.app/profile/did:plc:6dqwcno63e7jsrgjj3rdcbtm/post/3n5qdxrybrc2t",
+      "record": {
+        "$type": "app.bsky.feed.post",
+        "createdAt": "2026-12-28T14:28:07.518Z",
+        "langs": [
+          "en"
+        ],
+        "text": "つかれ手"
+      }
+    },
     {
       "uri": "at://did:plc:6dqwcno63e7jsrgjj3rdcbtm/app.bsky.feed.post/3n5nsnhbpw223",
       "cid": "bafyreienoyjneoqwzniyo72obtwqpwjvueptngx4gmm5xxjeyalfakaxne",
