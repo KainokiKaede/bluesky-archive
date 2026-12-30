@@ -7,8 +7,242 @@
     "description": "かいのきかえで です。同人サークルUNVALANCE代表/音屋/DTM/東方/LifeHack/UT(OB)/陸路世界一周済/1988",
     "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:6dqwcno63e7jsrgjj3rdcbtm/bafkreihhxqlj4tnkr6zhrexqe2ajfsdev3ouyp2nbp5d7l5tdtwumcpxgu"
   },
-  "updated_at": "2026-12-29T07:25:40Z",
+  "updated_at": "2026-12-30T06:51:44Z",
   "posts": [
+    {
+      "uri": "at://did:plc:6dqwcno63e7jsrgjj3rdcbtm/app.bsky.feed.post/3n5ulcx6wrs2u",
+      "cid": "bafyreicr73fhdmjjfznhbpk56n4wcubzakgzatts5rmfrbd7nkks7codaa",
+      "url": "https://bsky.app/profile/did:plc:6dqwcno63e7jsrgjj3rdcbtm/post/3n5ulcx6wrs2u",
+      "record": {
+        "$type": "app.bsky.feed.post",
+        "createdAt": "2026-12-30T06:50:17.227Z",
+        "langs": [
+          "en"
+        ],
+        "text": "まったりしていたが離脱〜"
+      }
+    },
+    {
+      "uri": "at://did:plc:6dqwcno63e7jsrgjj3rdcbtm/app.bsky.feed.post/3n5uivqenos2u",
+      "cid": "bafyreifxydkox63nvfgvi27uyjy5jxz2e6ljpx5ozlijer2fmr6mu7bpqu",
+      "url": "https://bsky.app/profile/did:plc:6dqwcno63e7jsrgjj3rdcbtm/post/3n5uivqenos2u",
+      "record": {
+        "$type": "app.bsky.feed.post",
+        "createdAt": "2026-12-30T06:07:06.382Z",
+        "langs": [
+          "en"
+        ],
+        "text": "久しぶりにヒートテック着たんだけど、これもしかしてエアリズムより寒いかもしれんな（汗が冷える）。"
+      }
+    },
+    {
+      "uri": "at://did:plc:6dqwcno63e7jsrgjj3rdcbtm/app.bsky.feed.post/3n5ufedvkys23",
+      "cid": "bafyreigfpjp7dksqw57lrgrwnqfqscx7cbjjpf4wksjoctsyeu2526nwda",
+      "url": "https://bsky.app/profile/did:plc:6dqwcno63e7jsrgjj3rdcbtm/post/3n5ufedvkys23",
+      "record": {
+        "$type": "app.bsky.feed.post",
+        "createdAt": "2026-12-30T05:03:41.656Z",
+        "langs": [
+          "en"
+        ],
+        "text": "企業ヤバい、ってか企業の一部が絶望的にヤバい"
+      }
+    },
+    {
+      "uri": "at://did:plc:6dqwcno63e7jsrgjj3rdcbtm/app.bsky.feed.post/3n5uevkh7i223",
+      "cid": "bafyreiaby5baqlkv5myjbi5zgbxejidhjqnna3onbghzbibo6vwwok4264",
+      "url": "https://bsky.app/profile/did:plc:6dqwcno63e7jsrgjj3rdcbtm/post/3n5uevkh7i223",
+      "record": {
+        "$type": "app.bsky.feed.post",
+        "createdAt": "2026-12-30T04:55:25.208Z",
+        "langs": [
+          "en"
+        ],
+        "text": "企業"
+      }
+    },
+    {
+      "uri": "at://did:plc:6dqwcno63e7jsrgjj3rdcbtm/app.bsky.feed.post/3n5udi4chms23",
+      "cid": "bafyreig2dhwxfhasqyyuajh5mtmichxxl4npkv7vjjww2is6x2zft62cp4",
+      "url": "https://bsky.app/profile/did:plc:6dqwcno63e7jsrgjj3rdcbtm/post/3n5udi4chms23",
+      "record": {
+        "$type": "app.bsky.feed.post",
+        "createdAt": "2026-12-30T04:30:00.424Z",
+        "langs": [
+          "en"
+        ],
+        "text": "西1、まるっとコスロムなの？"
+      }
+    },
+    {
+      "uri": "at://did:plc:6dqwcno63e7jsrgjj3rdcbtm/app.bsky.feed.post/3n5udhgmqfs23",
+      "cid": "bafyreiegf2u7orurjjhblq6b6tikoz7yg2k3txtbfqcoddtptl6x3m4ume",
+      "url": "https://bsky.app/profile/did:plc:6dqwcno63e7jsrgjj3rdcbtm/post/3n5udhgmqfs23",
+      "record": {
+        "$type": "app.bsky.feed.post",
+        "createdAt": "2026-12-30T04:29:37.691Z",
+        "langs": [
+          "en"
+        ],
+        "text": "エントランスから西への道の人混みがなかなかヤバいな。"
+      }
+    },
+    {
+      "uri": "at://did:plc:6dqwcno63e7jsrgjj3rdcbtm/app.bsky.feed.post/3n5ucciqu3c23",
+      "cid": "bafyreiehv4tx4dybgmuiqdaq6ne7lznmfl7xrec3r5mnm56zpuqomi4f6y",
+      "url": "https://bsky.app/profile/did:plc:6dqwcno63e7jsrgjj3rdcbtm/post/3n5ucciqu3c23",
+      "record": {
+        "$type": "app.bsky.feed.post",
+        "createdAt": "2026-12-30T04:08:58.410Z",
+        "langs": [
+          "en"
+        ],
+        "text": "超かぐ島、この時間帯はだいぶ整理がついていた。壁はヤバそうだったが……。"
+      }
+    },
+    {
+      "uri": "at://did:plc:6dqwcno63e7jsrgjj3rdcbtm/app.bsky.feed.post/3n5ub7aer3s23",
+      "cid": "bafyreiceb6572vjm5gl6ofbozeqfnzlvxr77g4yrcdvrku43556h4edv4a",
+      "url": "https://bsky.app/profile/did:plc:6dqwcno63e7jsrgjj3rdcbtm/post/3n5ub7aer3s23",
+      "record": {
+        "$type": "app.bsky.feed.post",
+        "createdAt": "2026-12-30T03:49:15.220Z",
+        "langs": [
+          "en"
+        ],
+        "text": "東7離脱、東4-6みつつ南西へ"
+      }
+    },
+    {
+      "uri": "at://did:plc:6dqwcno63e7jsrgjj3rdcbtm/app.bsky.feed.post/3n5u52kqbws23",
+      "cid": "bafyreihiv5vg7k62ks56tzyoyfaqbbj5p7qa6bn5z3gpzyqmjz2rrsh33u",
+      "url": "https://bsky.app/profile/did:plc:6dqwcno63e7jsrgjj3rdcbtm/post/3n5u52kqbws23",
+      "record": {
+        "$type": "app.bsky.feed.post",
+        "createdAt": "2026-12-30T02:35:03.343Z",
+        "langs": [
+          "en"
+        ],
+        "text": "11:35 東8"
+      }
+    },
+    {
+      "uri": "at://did:plc:6dqwcno63e7jsrgjj3rdcbtm/app.bsky.feed.post/3n5u3x4l6zs23",
+      "cid": "bafyreib5kn2n5dyhfix5xoi76oab4ifuoqurxwlxicj7fpldloeddn4zie",
+      "url": "https://bsky.app/profile/did:plc:6dqwcno63e7jsrgjj3rdcbtm/post/3n5u3x4l6zs23",
+      "record": {
+        "$type": "app.bsky.feed.post",
+        "createdAt": "2026-12-30T02:15:14.089Z",
+        "langs": [
+          "en"
+        ],
+        "text": "11:14列移動"
+      }
+    },
+    {
+      "uri": "at://did:plc:6dqwcno63e7jsrgjj3rdcbtm/app.bsky.feed.post/3n5tzkplg6k23",
+      "cid": "bafyreid3akeohzs635fyskvps62l3n6asape37loyperg7xyujrlubucui",
+      "url": "https://bsky.app/profile/did:plc:6dqwcno63e7jsrgjj3rdcbtm/post/3n5tzkplg6k23",
+      "record": {
+        "$type": "app.bsky.feed.post",
+        "createdAt": "2026-12-30T01:32:30.331Z",
+        "langs": [
+          "en"
+        ],
+        "text": "東待機列、平和。暑過ぎず寒過ぎず。夏に引き続き難易度ひかえめのコミケになりそう。"
+      }
+    },
+    {
+      "uri": "at://did:plc:6dqwcno63e7jsrgjj3rdcbtm/app.bsky.feed.post/3n5tzi762jk23",
+      "cid": "bafyreidlz4jntjkpwn3g6vo36hxuus3s3fa2pybpvixysvddk4qqpdnnsi",
+      "url": "https://bsky.app/profile/did:plc:6dqwcno63e7jsrgjj3rdcbtm/post/3n5tzi762jk23",
+      "record": {
+        "$type": "app.bsky.feed.post",
+        "createdAt": "2026-12-30T01:31:06.006Z",
+        "langs": [
+          "en"
+        ],
+        "text": "8888"
+      }
+    },
+    {
+      "uri": "at://did:plc:6dqwcno63e7jsrgjj3rdcbtm/app.bsky.feed.post/3n5tv6usnac23",
+      "cid": "bafyreidx4maybkkmjle63p62b2vvr32blgfhqgwdx7uauc4j2adrtfvzcy",
+      "url": "https://bsky.app/profile/did:plc:6dqwcno63e7jsrgjj3rdcbtm/post/3n5tv6usnac23",
+      "record": {
+        "$type": "app.bsky.feed.post",
+        "createdAt": "2026-12-30T00:14:18.189Z",
+        "langs": [
+          "en"
+        ],
+        "text": "9:12 東駐車場一般AM最後尾"
+      }
+    },
+    {
+      "uri": "at://did:plc:6dqwcno63e7jsrgjj3rdcbtm/app.bsky.feed.post/3n5ttkyo5tk23",
+      "cid": "bafyreihjlyq3knm25gtcnyrzcdbv7x2b3o2s4w7nfjms77oxhfdidzluey",
+      "url": "https://bsky.app/profile/did:plc:6dqwcno63e7jsrgjj3rdcbtm/post/3n5ttkyo5tk23",
+      "record": {
+        "$type": "app.bsky.feed.post",
+        "createdAt": "2026-12-29T23:45:17.406Z",
+        "langs": [
+          "en"
+        ],
+        "text": "まだテレポじゃなくていいよね？"
+      }
+    },
+    {
+      "uri": "at://did:plc:6dqwcno63e7jsrgjj3rdcbtm/app.bsky.feed.post/3n5tsvxpjgs23",
+      "cid": "bafyreifj3gpr4qfsd4rqvrz2m4t7zpa4zbruir2bnzndk2lpgkpv5r6qii",
+      "url": "https://bsky.app/profile/did:plc:6dqwcno63e7jsrgjj3rdcbtm/post/3n5tsvxpjgs23",
+      "record": {
+        "$type": "app.bsky.feed.post",
+        "createdAt": "2026-12-29T23:33:31.759Z",
+        "langs": [
+          "en"
+        ],
+        "text": "8:30新橋発。あまり混んでない。ピークは過ぎたか……。"
+      }
+    },
+    {
+      "uri": "at://did:plc:6dqwcno63e7jsrgjj3rdcbtm/app.bsky.feed.post/3n5tso4dty223",
+      "cid": "bafyreiftrttay24vmzqlfkffmb4bh2mcplv4om4ensxqztrgssb7emsic4",
+      "url": "https://bsky.app/profile/did:plc:6dqwcno63e7jsrgjj3rdcbtm/post/3n5tso4dty223",
+      "record": {
+        "$type": "app.bsky.feed.post",
+        "createdAt": "2026-12-29T23:29:08.184Z",
+        "langs": [
+          "en"
+        ],
+        "text": "ミルクスタンドなくなるんだ……。電子決済化とかコロナとかを乗り越えたから当面安泰かと思ってた。"
+      }
+    },
+    {
+      "uri": "at://did:plc:6dqwcno63e7jsrgjj3rdcbtm/app.bsky.feed.post/3n5tsggsdkc23",
+      "cid": "bafyreigsudsooios72q6gil2sxmp3wkm7dld2w4ham3qefx7pjquw3yvmy",
+      "url": "https://bsky.app/profile/did:plc:6dqwcno63e7jsrgjj3rdcbtm/post/3n5tsggsdkc23",
+      "record": {
+        "$type": "app.bsky.feed.post",
+        "createdAt": "2026-12-29T23:24:50.709Z",
+        "langs": [
+          "en"
+        ],
+        "text": "オシマイの空気だ……。"
+      }
+    },
+    {
+      "uri": "at://did:plc:6dqwcno63e7jsrgjj3rdcbtm/app.bsky.feed.post/3n5tr4fzcvs23",
+      "cid": "bafyreidt3wd2jbyjemj5urwds4rpt5vdq53fegwjhfnkfhcun4obccnjpm",
+      "url": "https://bsky.app/profile/did:plc:6dqwcno63e7jsrgjj3rdcbtm/post/3n5tr4fzcvs23",
+      "record": {
+        "$type": "app.bsky.feed.post",
+        "createdAt": "2026-12-29T23:01:20.602Z",
+        "langs": [
+          "en"
+        ],
+        "text": "でっぱつ"
+      }
+    },
     {
       "uri": "at://did:plc:6dqwcno63e7jsrgjj3rdcbtm/app.bsky.feed.post/3n5ry2bv2d22m",
       "cid": "bafyreicnniqneb2fceusj2abcguypuntiwpqo5qwps6whkcdmvvj3dyg3a",
