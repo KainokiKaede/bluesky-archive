@@ -7,8 +7,284 @@
     "description": "かいのきかえで です。同人サークルUNVALANCE代表/音屋/DTM/東方/LifeHack/UT(OB)/陸路世界一周済/1988",
     "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:6dqwcno63e7jsrgjj3rdcbtm/bafkreihhxqlj4tnkr6zhrexqe2ajfsdev3ouyp2nbp5d7l5tdtwumcpxgu"
   },
-  "updated_at": "2026-12-30T06:51:44Z",
+  "updated_at": "2026-12-31T06:52:46Z",
   "posts": [
+    {
+      "uri": "at://did:plc:6dqwcno63e7jsrgjj3rdcbtm/app.bsky.feed.post/3n5wmkf6w5k2n",
+      "cid": "bafyreicrvxin4vu6w62jvhgd5cm5on4mghyrfmqbvhgqcceud3x6vsibey",
+      "url": "https://bsky.app/profile/did:plc:6dqwcno63e7jsrgjj3rdcbtm/post/3n5wmkf6w5k2n",
+      "record": {
+        "$type": "app.bsky.feed.post",
+        "createdAt": "2026-12-31T02:17:40.006Z",
+        "langs": [
+          "ja"
+        ],
+        "text": "地球が静止する日 観た。すすれました。"
+      }
+    },
+    {
+      "uri": "at://did:plc:6dqwcno63e7jsrgjj3rdcbtm/app.bsky.feed.post/3n5v642rfas2l",
+      "cid": "bafyreife5fmcma43gtzqwxbvggjfnucsenmpdbiyblhgax3bfqeochgixq",
+      "url": "https://bsky.app/profile/did:plc:6dqwcno63e7jsrgjj3rdcbtm/post/3n5v642rfas2l",
+      "record": {
+        "$type": "app.bsky.feed.post",
+        "createdAt": "2026-12-30T12:26:27.192Z",
+        "embed": {
+          "$type": "app.bsky.embed.external",
+          "external": {
+            "description": "YouTube video",
+            "title": "",
+            "uri": "https://youtube.com/live/p9hgmtsYPW0"
+          }
+        },
+        "facets": [
+          {
+            "features": [
+              {
+                "$type": "app.bsky.richtext.facet#link",
+                "uri": "https://youtube.com/live/p9hgmtsYPW0"
+              }
+            ],
+            "index": {
+              "byteEnd": 112,
+              "byteStart": 85
+            }
+          }
+        ],
+        "langs": [
+          "ja"
+        ],
+        "text": "【ネタバレ注意】 Outer Wilds - The Stranger They Are (Mod) 実況プレイ5\n\nyoutube.com/live/p9hgmts..."
+      },
+      "embed": {
+        "external": {
+          "uri": "https://youtube.com/live/p9hgmtsYPW0",
+          "title": "",
+          "description": "YouTube video"
+        },
+        "$type": "app.bsky.embed.external#view"
+      }
+    },
+    {
+      "uri": "at://did:plc:6dqwcno63e7jsrgjj3rdcbtm/app.bsky.feed.post/3n5v55cqxek2l",
+      "cid": "bafyreiaytuto3a5jpaisx2w4f54rmeald2hfcjkye4i2mjxbr3mqssedgy",
+      "url": "https://bsky.app/profile/did:plc:6dqwcno63e7jsrgjj3rdcbtm/post/3n5v55cqxek2l",
+      "record": {
+        "$type": "app.bsky.feed.post",
+        "createdAt": "2026-12-30T12:09:15.379Z",
+        "langs": [
+          "ja"
+        ],
+        "text": "あー明日から秋月も千石もお休みか。"
+      }
+    },
+    {
+      "uri": "at://did:plc:6dqwcno63e7jsrgjj3rdcbtm/app.bsky.feed.post/3n5v4uzuefc2y",
+      "cid": "bafyreigz4ib7lqi3icz5nvp4cv3pjzb2uzthoarzmx3je7alxks7azf2zq",
+      "url": "https://bsky.app/profile/did:plc:6dqwcno63e7jsrgjj3rdcbtm/post/3n5v4uzuefc2y",
+      "record": {
+        "$type": "app.bsky.feed.post",
+        "createdAt": "2026-12-30T12:04:37.618Z",
+        "langs": [
+          "ja"
+        ],
+        "reply": {
+          "parent": {
+            "cid": "bafyreifvffaw5oalk4t6vhloeaet7pzko2srxhhjdakwexfbiucq5dixpe",
+            "uri": "at://did:plc:ozqu5dgl4ho6stqvwfqcskx3/app.bsky.feed.post/3n5v4swrqyc2d"
+          },
+          "root": {
+            "cid": "bafyreiawbwmomgjvh3hury6a4gvohkltw7jsxwnrl4tcwqow2w5g6fb7cm",
+            "uri": "at://did:plc:ozqu5dgl4ho6stqvwfqcskx3/app.bsky.feed.post/3n5v4k5pmic2d"
+          }
+        },
+        "text": "12時間連続講義は非人道的じゃない！？！？"
+      }
+    },
+    {
+      "uri": "at://did:plc:6dqwcno63e7jsrgjj3rdcbtm/app.bsky.feed.post/3n5v4mu344s2d",
+      "cid": "bafyreic3t6hbafmvqt27zvauzeayxwfjxs4ss5lw3amlcevl42amnqnk74",
+      "url": "https://bsky.app/profile/did:plc:6dqwcno63e7jsrgjj3rdcbtm/post/3n5v4mu344s2d",
+      "record": {
+        "$type": "app.bsky.feed.post",
+        "createdAt": "2026-12-30T12:00:03.111Z",
+        "langs": [
+          "ja"
+        ],
+        "reply": {
+          "parent": {
+            "cid": "bafyreiawbwmomgjvh3hury6a4gvohkltw7jsxwnrl4tcwqow2w5g6fb7cm",
+            "uri": "at://did:plc:ozqu5dgl4ho6stqvwfqcskx3/app.bsky.feed.post/3n5v4k5pmic2d"
+          },
+          "root": {
+            "cid": "bafyreiawbwmomgjvh3hury6a4gvohkltw7jsxwnrl4tcwqow2w5g6fb7cm",
+            "uri": "at://did:plc:ozqu5dgl4ho6stqvwfqcskx3/app.bsky.feed.post/3n5v4k5pmic2d"
+          }
+        },
+        "text": "無限にのどこわれてない？"
+      }
+    },
+    {
+      "uri": "at://did:plc:6dqwcno63e7jsrgjj3rdcbtm/app.bsky.feed.post/3n5v4buosqk2q",
+      "cid": "bafyreihznurbvibgfum4yh6uyi57zivipagfq4yam2iaol67w5dgang24u",
+      "url": "https://bsky.app/profile/did:plc:6dqwcno63e7jsrgjj3rdcbtm/post/3n5v4buosqk2q",
+      "record": {
+        "$type": "app.bsky.feed.post",
+        "createdAt": "2026-12-30T11:53:54.657Z",
+        "embed": {
+          "$type": "app.bsky.embed.external",
+          "external": {
+            "description": "今年も今年の振り返りをしようと思います。 概観 おおむね日常に圧倒されていた一年でした。子供の世話とイヌの世話をしていると可処分時間が消滅する。 心ここにあらずでただ日々が過ぎていくな— 楷ノ木かえで (@kainokikaede.bsky.social) 2026-03-11T03:01:14.402Zbsky.app 日常に取り殺される— 楷ノ木かえで (@kainokikaede.bsky....",
+            "thumb": {
+              "$type": "blob",
+              "ref": {
+                "$link": "bafkreiamdcwdaolz63jo4fw4aya4ufhxer7ryzlvvbhlzxk6qpehrtofve"
+              },
+              "mimeType": "image/jpeg",
+              "size": 100081
+            },
+            "title": "2026年の振り返り - KainokiKaede's diary",
+            "uri": "https://kainokikaede.hatenablog.com/entry/2026/12/30/205331"
+          }
+        },
+        "facets": [
+          {
+            "features": [
+              {
+                "$type": "app.bsky.richtext.facet#link",
+                "uri": "https://kainokikaede.hatenablog.com/entry/2026/12/30/205331"
+              }
+            ],
+            "index": {
+              "byteEnd": 129,
+              "byteStart": 86
+            }
+          },
+          {
+            "features": [
+              {
+                "$type": "app.bsky.richtext.facet#tag",
+                "tag": "はてなブログ"
+              }
+            ],
+            "index": {
+              "byteEnd": 149,
+              "byteStart": 130
+            }
+          }
+        ],
+        "langs": [
+          "ja"
+        ],
+        "text": "はてなブログに投稿しました\n2026年の振り返り - KainokiKaede's diary kainokikaede.hatenablog.com/entry/2026/1...\n#はてなブログ"
+      },
+      "embed": {
+        "external": {
+          "uri": "https://kainokikaede.hatenablog.com/entry/2026/12/30/205331",
+          "title": "2026年の振り返り - KainokiKaede's diary",
+          "description": "今年も今年の振り返りをしようと思います。 概観 おおむね日常に圧倒されていた一年でした。子供の世話とイヌの世話をしていると可処分時間が消滅する。 心ここにあらずでただ日々が過ぎていくな— 楷ノ木かえで (@kainokikaede.bsky.social) 2026-03-11T03:01:14.402Zbsky.app 日常に取り殺される— 楷ノ木かえで (@kainokikaede.bsky....",
+          "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:6dqwcno63e7jsrgjj3rdcbtm/bafkreiamdcwdaolz63jo4fw4aya4ufhxer7ryzlvvbhlzxk6qpehrtofve"
+        },
+        "$type": "app.bsky.embed.external#view"
+      }
+    },
+    {
+      "uri": "at://did:plc:6dqwcno63e7jsrgjj3rdcbtm/app.bsky.feed.post/3n5uyoko5os2l",
+      "cid": "bafyreia6u46y74h4aizfyro24tsvdxe6h4cljrb7nsuvgtu3x736d6nnkm",
+      "url": "https://bsky.app/profile/did:plc:6dqwcno63e7jsrgjj3rdcbtm/post/3n5uyoko5os2l",
+      "record": {
+        "$type": "app.bsky.feed.post",
+        "createdAt": "2026-12-30T10:49:25.391Z",
+        "facets": [
+          {
+            "features": [
+              {
+                "$type": "app.bsky.richtext.facet#tag",
+                "tag": "RTAinJapan"
+              }
+            ],
+            "index": {
+              "byteEnd": 47,
+              "byteStart": 36
+            }
+          }
+        ],
+        "langs": [
+          "ja"
+        ],
+        "text": "VRゲームのRTAって難しそう #RTAinJapan"
+      }
+    },
+    {
+      "uri": "at://did:plc:6dqwcno63e7jsrgjj3rdcbtm/app.bsky.feed.post/3n5ussiuzrk2u",
+      "cid": "bafyreibslpwz3qsndazlox4dbxanbwf4aqwhcibuxw3rdty33okn2dbh4y",
+      "url": "https://bsky.app/profile/did:plc:6dqwcno63e7jsrgjj3rdcbtm/post/3n5ussiuzrk2u",
+      "record": {
+        "$type": "app.bsky.feed.post",
+        "createdAt": "2026-12-30T09:04:15.287Z",
+        "langs": [
+          "en"
+        ],
+        "reply": {
+          "parent": {
+            "cid": "bafyreido2pzs2ui5cpbuz4p5tdpjwv72uu2hgvyra73namspkmsmd5ienu",
+            "uri": "at://did:plc:jk4x5pj3ybsnngf6aamtpe3u/app.bsky.feed.post/3n5usmg5y7s25"
+          },
+          "root": {
+            "cid": "bafyreialxy5jbdfsd76eni5mx4gvstyahqdgzm3dqdwngvjyfckebc6yyu",
+            "uri": "at://did:plc:6dqwcno63e7jsrgjj3rdcbtm/app.bsky.feed.post/3n5usfqsqk22u"
+          }
+        },
+        "text": "ご挨拶できず申し訳ありません〜！"
+      }
+    },
+    {
+      "uri": "at://did:plc:6dqwcno63e7jsrgjj3rdcbtm/app.bsky.feed.post/3n5usfqsqk22u",
+      "cid": "bafyreialxy5jbdfsd76eni5mx4gvstyahqdgzm3dqdwngvjyfckebc6yyu",
+      "url": "https://bsky.app/profile/did:plc:6dqwcno63e7jsrgjj3rdcbtm/post/3n5usfqsqk22u",
+      "record": {
+        "$type": "app.bsky.feed.post",
+        "createdAt": "2026-12-30T08:57:07.389Z",
+        "embed": {
+          "$type": "app.bsky.embed.images",
+          "images": [
+            {
+              "alt": "",
+              "aspectRatio": {
+                "height": 2858,
+                "width": 2877
+              },
+              "image": {
+                "$type": "blob",
+                "ref": {
+                  "$link": "bafkreibil4imjy35sdf5trbeouepa47yojlecumqtrecyna2io5xidczvi"
+                },
+                "mimeType": "image/jpeg",
+                "size": 1935009
+              }
+            }
+          ]
+        },
+        "langs": [
+          "en"
+        ],
+        "text": "コミケットに行ったあとに上げる写真"
+      },
+      "embed": {
+        "images": [
+          {
+            "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:6dqwcno63e7jsrgjj3rdcbtm/bafkreibil4imjy35sdf5trbeouepa47yojlecumqtrecyna2io5xidczvi",
+            "fullsize": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:6dqwcno63e7jsrgjj3rdcbtm/bafkreibil4imjy35sdf5trbeouepa47yojlecumqtrecyna2io5xidczvi",
+            "alt": "",
+            "aspectRatio": {
+              "height": 2858,
+              "width": 2877
+            }
+          }
+        ],
+        "$type": "app.bsky.embed.images#view"
+      }
+    },
     {
       "uri": "at://did:plc:6dqwcno63e7jsrgjj3rdcbtm/app.bsky.feed.post/3n5ulcx6wrs2u",
       "cid": "bafyreicr73fhdmjjfznhbpk56n4wcubzakgzatts5rmfrbd7nkks7codaa",
