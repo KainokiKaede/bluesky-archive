@@ -7,8 +7,316 @@
     "description": "かいのきかえで です。同人サークルUNVALANCE代表/音屋/DTM/東方/LifeHack/UT(OB)/陸路世界一周済/1988",
     "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:6dqwcno63e7jsrgjj3rdcbtm/bafkreihhxqlj4tnkr6zhrexqe2ajfsdev3ouyp2nbp5d7l5tdtwumcpxgu"
   },
-  "updated_at": "2026-12-31T06:52:46Z",
+  "updated_at": "2027-01-01T07:16:54Z",
   "posts": [
+    {
+      "uri": "at://did:plc:6dqwcno63e7jsrgjj3rdcbtm/app.bsky.feed.post/3n5zby3x57s2k",
+      "cid": "bafyreidgubfy7alkrb76fvdwfbz6zlyk2hh6w5xump63vbfgdlmsi6gngi",
+      "url": "https://bsky.app/profile/did:plc:6dqwcno63e7jsrgjj3rdcbtm/post/3n5zby3x57s2k",
+      "record": {
+        "$type": "app.bsky.feed.post",
+        "createdAt": "2027-01-01T03:46:28.129Z",
+        "embed": {
+          "$type": "app.bsky.embed.images",
+          "images": [
+            {
+              "alt": "",
+              "aspectRatio": {
+                "height": 4000,
+                "width": 3000
+              },
+              "image": {
+                "$type": "blob",
+                "ref": {
+                  "$link": "bafkreidzmhxfckt4bbo74ooobrpin7zfhysd7lvp6yxmqicc5a2c4yjiby"
+                },
+                "mimeType": "image/jpeg",
+                "size": 1937553
+              }
+            }
+          ]
+        },
+        "langs": [
+          "en"
+        ],
+        "text": "風が強すぎる"
+      },
+      "embed": {
+        "images": [
+          {
+            "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:6dqwcno63e7jsrgjj3rdcbtm/bafkreidzmhxfckt4bbo74ooobrpin7zfhysd7lvp6yxmqicc5a2c4yjiby",
+            "fullsize": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:6dqwcno63e7jsrgjj3rdcbtm/bafkreidzmhxfckt4bbo74ooobrpin7zfhysd7lvp6yxmqicc5a2c4yjiby",
+            "alt": "",
+            "aspectRatio": {
+              "height": 4000,
+              "width": 3000
+            }
+          }
+        ],
+        "$type": "app.bsky.embed.images#view"
+      }
+    },
+    {
+      "uri": "at://did:plc:6dqwcno63e7jsrgjj3rdcbtm/app.bsky.feed.post/3n5z7io6tis2k",
+      "cid": "bafyreie5v6xfgl3tfqung7otzlcvdv4fpkgdh2xcxwm2hq3fkj2vvacvvy",
+      "url": "https://bsky.app/profile/did:plc:6dqwcno63e7jsrgjj3rdcbtm/post/3n5z7io6tis2k",
+      "record": {
+        "$type": "app.bsky.feed.post",
+        "createdAt": "2027-01-01T03:02:02.903Z",
+        "embed": {
+          "$type": "app.bsky.embed.images",
+          "images": [
+            {
+              "alt": "",
+              "aspectRatio": {
+                "height": 3000,
+                "width": 4000
+              },
+              "image": {
+                "$type": "blob",
+                "ref": {
+                  "$link": "bafkreibto7nyh4pdmbw5agtn2ogneh7kr4c2t6vq2lwj3lhnf6tpivf5pe"
+                },
+                "mimeType": "image/jpeg",
+                "size": 1962965
+              }
+            }
+          ]
+        },
+        "langs": [
+          "en"
+        ],
+        "text": "わしの雑煮はこれや"
+      },
+      "embed": {
+        "images": [
+          {
+            "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:6dqwcno63e7jsrgjj3rdcbtm/bafkreibto7nyh4pdmbw5agtn2ogneh7kr4c2t6vq2lwj3lhnf6tpivf5pe",
+            "fullsize": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:6dqwcno63e7jsrgjj3rdcbtm/bafkreibto7nyh4pdmbw5agtn2ogneh7kr4c2t6vq2lwj3lhnf6tpivf5pe",
+            "alt": "",
+            "aspectRatio": {
+              "height": 3000,
+              "width": 4000
+            }
+          }
+        ],
+        "$type": "app.bsky.embed.images#view"
+      }
+    },
+    {
+      "uri": "at://did:plc:6dqwcno63e7jsrgjj3rdcbtm/app.bsky.feed.post/3n5z7fhyh5s2k",
+      "cid": "bafyreihgkobqers7cc2ltyzk7fobsksw5ohfod23nrqqd36na3heyzwecm",
+      "url": "https://bsky.app/profile/did:plc:6dqwcno63e7jsrgjj3rdcbtm/post/3n5z7fhyh5s2k",
+      "record": {
+        "$type": "app.bsky.feed.post",
+        "createdAt": "2027-01-01T03:00:15.735Z",
+        "embed": {
+          "$type": "app.bsky.embed.images",
+          "images": [
+            {
+              "alt": "",
+              "aspectRatio": {
+                "height": 3000,
+                "width": 4000
+              },
+              "image": {
+                "$type": "blob",
+                "ref": {
+                  "$link": "bafkreighuwkpkxqrncbaqoyj7lsrof2k67hulylexubgdlvmlvwyzxnzk4"
+                },
+                "mimeType": "image/jpeg",
+                "size": 1961501
+              }
+            }
+          ]
+        },
+        "langs": [
+          "en"
+        ],
+        "text": "来たことない駅"
+      },
+      "embed": {
+        "images": [
+          {
+            "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:6dqwcno63e7jsrgjj3rdcbtm/bafkreighuwkpkxqrncbaqoyj7lsrof2k67hulylexubgdlvmlvwyzxnzk4",
+            "fullsize": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:6dqwcno63e7jsrgjj3rdcbtm/bafkreighuwkpkxqrncbaqoyj7lsrof2k67hulylexubgdlvmlvwyzxnzk4",
+            "alt": "",
+            "aspectRatio": {
+              "height": 3000,
+              "width": 4000
+            }
+          }
+        ],
+        "$type": "app.bsky.embed.images#view"
+      }
+    },
+    {
+      "uri": "at://did:plc:6dqwcno63e7jsrgjj3rdcbtm/app.bsky.feed.post/3n5yv7wcbf222",
+      "cid": "bafyreieqvcja54xgcwm4p5jyxucq5vnevm6brrj7gmls2jo4yhr76fe5ri",
+      "url": "https://bsky.app/profile/did:plc:6dqwcno63e7jsrgjj3rdcbtm/post/3n5yv7wcbf222",
+      "record": {
+        "$type": "app.bsky.feed.post",
+        "createdAt": "2026-12-31T23:58:11.994Z",
+        "embed": {
+          "$type": "app.bsky.embed.images",
+          "images": [
+            {
+              "alt": "",
+              "aspectRatio": {
+                "height": 3000,
+                "width": 4000
+              },
+              "image": {
+                "$type": "blob",
+                "ref": {
+                  "$link": "bafkreidcjvtw24bxz5jvr57y33olza7umbmb7bxdoca2yta6weomvcujty"
+                },
+                "mimeType": "image/jpeg",
+                "size": 1959900
+              }
+            }
+          ]
+        },
+        "langs": [
+          "en"
+        ],
+        "text": "新年早々おでかけ"
+      },
+      "embed": {
+        "images": [
+          {
+            "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:6dqwcno63e7jsrgjj3rdcbtm/bafkreidcjvtw24bxz5jvr57y33olza7umbmb7bxdoca2yta6weomvcujty",
+            "fullsize": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:6dqwcno63e7jsrgjj3rdcbtm/bafkreidcjvtw24bxz5jvr57y33olza7umbmb7bxdoca2yta6weomvcujty",
+            "alt": "",
+            "aspectRatio": {
+              "height": 3000,
+              "width": 4000
+            }
+          }
+        ],
+        "$type": "app.bsky.embed.images#view"
+      }
+    },
+    {
+      "uri": "at://did:plc:6dqwcno63e7jsrgjj3rdcbtm/app.bsky.feed.post/3n5ytix6pck22",
+      "cid": "bafyreidccp5gjexcf32vhl6x4aw4cjsdiagmy2xrloz56nrk6dk6fmqch4",
+      "url": "https://bsky.app/profile/did:plc:6dqwcno63e7jsrgjj3rdcbtm/post/3n5ytix6pck22",
+      "record": {
+        "$type": "app.bsky.feed.post",
+        "createdAt": "2026-12-31T23:27:27.432Z",
+        "embed": {
+          "$type": "app.bsky.embed.images",
+          "images": [
+            {
+              "alt": "",
+              "aspectRatio": {
+                "height": 2890,
+                "width": 3854
+              },
+              "image": {
+                "$type": "blob",
+                "ref": {
+                  "$link": "bafkreicjy2llb5oqnlfhkjsysn5sor34voa2egf3fqp7bbfjxnzll5nwdq"
+                },
+                "mimeType": "image/jpeg",
+                "size": 1963292
+              }
+            }
+          ]
+        },
+        "langs": [
+          "en"
+        ],
+        "text": "今年もよろしくお願いします。"
+      },
+      "embed": {
+        "images": [
+          {
+            "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:6dqwcno63e7jsrgjj3rdcbtm/bafkreicjy2llb5oqnlfhkjsysn5sor34voa2egf3fqp7bbfjxnzll5nwdq",
+            "fullsize": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:6dqwcno63e7jsrgjj3rdcbtm/bafkreicjy2llb5oqnlfhkjsysn5sor34voa2egf3fqp7bbfjxnzll5nwdq",
+            "alt": "",
+            "aspectRatio": {
+              "height": 2890,
+              "width": 3854
+            }
+          }
+        ],
+        "$type": "app.bsky.embed.images#view"
+      }
+    },
+    {
+      "uri": "at://did:plc:6dqwcno63e7jsrgjj3rdcbtm/app.bsky.feed.post/3n5yop2yyvs22",
+      "cid": "bafyreid2pcabuoqsrvk3xjunc326rdnfsu5pubw3ahauhmmc44qiawgqxi",
+      "url": "https://bsky.app/profile/did:plc:6dqwcno63e7jsrgjj3rdcbtm/post/3n5yop2yyvs22",
+      "record": {
+        "$type": "app.bsky.feed.post",
+        "createdAt": "2026-12-31T22:01:24.055Z",
+        "langs": [
+          "en"
+        ],
+        "text": "起きた！ あけましておめでとうございます！"
+      }
+    },
+    {
+      "uri": "at://did:plc:6dqwcno63e7jsrgjj3rdcbtm/app.bsky.feed.post/3n5xrem7vhs2u",
+      "cid": "bafyreiakipqqb6x2g3e5nnvhhvnnnu63xyqg4h6dw3yetqa6al5zwgbvia",
+      "url": "https://bsky.app/profile/did:plc:6dqwcno63e7jsrgjj3rdcbtm/post/3n5xrem7vhs2u",
+      "record": {
+        "$type": "app.bsky.feed.post",
+        "createdAt": "2026-12-31T13:16:34.497Z",
+        "embed": {
+          "$type": "app.bsky.embed.images",
+          "images": [
+            {
+              "alt": "",
+              "aspectRatio": {
+                "height": 4000,
+                "width": 3000
+              },
+              "image": {
+                "$type": "blob",
+                "ref": {
+                  "$link": "bafkreie6r2ygre4w4ihcy3sl7sav624c33x42sv5fkwghlyererkkg4pl4"
+                },
+                "mimeType": "image/jpeg",
+                "size": 1771648
+              }
+            }
+          ]
+        },
+        "langs": [
+          "en"
+        ],
+        "text": "お先"
+      },
+      "embed": {
+        "images": [
+          {
+            "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:6dqwcno63e7jsrgjj3rdcbtm/bafkreie6r2ygre4w4ihcy3sl7sav624c33x42sv5fkwghlyererkkg4pl4",
+            "fullsize": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:6dqwcno63e7jsrgjj3rdcbtm/bafkreie6r2ygre4w4ihcy3sl7sav624c33x42sv5fkwghlyererkkg4pl4",
+            "alt": "",
+            "aspectRatio": {
+              "height": 4000,
+              "width": 3000
+            }
+          }
+        ],
+        "$type": "app.bsky.embed.images#view"
+      }
+    },
+    {
+      "uri": "at://did:plc:6dqwcno63e7jsrgjj3rdcbtm/app.bsky.feed.post/3n5xm4mrofc2u",
+      "cid": "bafyreicyjsxljbtfienkhhgrtm6z45mj4xgsugarlaf6iozqacnpglyjoi",
+      "url": "https://bsky.app/profile/did:plc:6dqwcno63e7jsrgjj3rdcbtm/post/3n5xm4mrofc2u",
+      "record": {
+        "$type": "app.bsky.feed.post",
+        "createdAt": "2026-12-31T11:42:37.938Z",
+        "langs": [
+          "en"
+        ],
+        "text": "オシマイが終わっていく……。"
+      }
+    },
     {
       "uri": "at://did:plc:6dqwcno63e7jsrgjj3rdcbtm/app.bsky.feed.post/3n5wmkf6w5k2n",
       "cid": "bafyreicrvxin4vu6w62jvhgd5cm5on4mghyrfmqbvhgqcceud3x6vsibey",
