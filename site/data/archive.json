@@ -7,8 +7,143 @@
     "description": "かいのきかえで です。同人サークルUNVALANCE代表/音屋/DTM/東方/LifeHack/UT(OB)/陸路世界一周済/1988",
     "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:6dqwcno63e7jsrgjj3rdcbtm/bafkreihhxqlj4tnkr6zhrexqe2ajfsdev3ouyp2nbp5d7l5tdtwumcpxgu"
   },
-  "updated_at": "2027-01-01T07:16:54Z",
+  "updated_at": "2027-01-02T06:48:21Z",
   "posts": [
+    {
+      "uri": "at://did:plc:6dqwcno63e7jsrgjj3rdcbtm/app.bsky.feed.post/3n644kbg7t22j",
+      "cid": "bafyreiawvl6e2a2eef355vjzgo4m5njxgogtazgck37ko3q777bc2gjuue",
+      "url": "https://bsky.app/profile/did:plc:6dqwcno63e7jsrgjj3rdcbtm/post/3n644kbg7t22j",
+      "record": {
+        "$type": "app.bsky.feed.post",
+        "createdAt": "2027-01-02T06:47:14.607Z",
+        "langs": [
+          "en"
+        ],
+        "reply": {
+          "parent": {
+            "cid": "bafyreiglk7ggbuer55g5temhj7xzj3infab3wx3jsweoi22fmjzicmgojq",
+            "uri": "at://did:plc:gt5rnxyhp4rs2mni4wy3st74/app.bsky.feed.post/3n5y5j32hfc2e"
+          },
+          "root": {
+            "cid": "bafyreiglk7ggbuer55g5temhj7xzj3infab3wx3jsweoi22fmjzicmgojq",
+            "uri": "at://did:plc:gt5rnxyhp4rs2mni4wy3st74/app.bsky.feed.post/3n5y5j32hfc2e"
+          }
+        },
+        "text": "合流いいすか？"
+      }
+    },
+    {
+      "uri": "at://did:plc:6dqwcno63e7jsrgjj3rdcbtm/app.bsky.feed.post/3n63sfp76ks2w",
+      "cid": "bafyreierrllsgdqz2nqwmtmprf3rwhxshacsyae7ulxlcfl5hzq2nrskru",
+      "url": "https://bsky.app/profile/did:plc:6dqwcno63e7jsrgjj3rdcbtm/post/3n63sfp76ks2w",
+      "record": {
+        "$type": "app.bsky.feed.post",
+        "createdAt": "2027-01-02T03:45:43.871Z",
+        "langs": [
+          "ja"
+        ],
+        "text": "ついに年賀状0通（そもそも昨日郵便受けを見るのを忘れてた）"
+      }
+    },
+    {
+      "uri": "at://did:plc:6dqwcno63e7jsrgjj3rdcbtm/app.bsky.feed.post/3n63ofvmi6s2p",
+      "cid": "bafyreibvrjadcabil4hjuzqivcnnqihskwrum3uxb5ww47dvunfhdletd4",
+      "url": "https://bsky.app/profile/did:plc:6dqwcno63e7jsrgjj3rdcbtm/post/3n63ofvmi6s2p",
+      "record": {
+        "$type": "app.bsky.feed.post",
+        "createdAt": "2027-01-02T02:34:15.630Z",
+        "langs": [
+          "ja"
+        ],
+        "text": "遊星からの物体X (映画、1982) 観た。南極とか触手とか好きだよね。"
+      }
+    },
+    {
+      "uri": "at://did:plc:6dqwcno63e7jsrgjj3rdcbtm/app.bsky.feed.post/3n62c477vo22k",
+      "cid": "bafyreiefzymm2unofdmumtik7uk5jkl4oqpyyppcy4aw5rcj3iu3jnczlu",
+      "url": "https://bsky.app/profile/did:plc:6dqwcno63e7jsrgjj3rdcbtm/post/3n62c477vo22k",
+      "record": {
+        "$type": "app.bsky.feed.post",
+        "createdAt": "2027-01-01T13:21:25.521Z",
+        "langs": [
+          "en"
+        ],
+        "text": "明日なにするかな……。"
+      }
+    },
+    {
+      "uri": "at://did:plc:6dqwcno63e7jsrgjj3rdcbtm/app.bsky.feed.post/3n62a3k3kqk2k",
+      "cid": "bafyreienqinwd7qi4ylkbbecgc7qjuf2r4dpdilc6rdmvbbbydb2tuedji",
+      "url": "https://bsky.app/profile/did:plc:6dqwcno63e7jsrgjj3rdcbtm/post/3n62a3k3kqk2k",
+      "record": {
+        "$type": "app.bsky.feed.post",
+        "createdAt": "2027-01-01T12:45:15.875Z",
+        "langs": [
+          "en"
+        ],
+        "text": "ふー帰着"
+      }
+    },
+    {
+      "uri": "at://did:plc:6dqwcno63e7jsrgjj3rdcbtm/app.bsky.feed.post/3n5zzxshmkc2t",
+      "cid": "bafyreidzxhjwcaok6jd3wh2wlyyqwyuzf5zm5ngkobssfwr4agzg5ctxuy",
+      "url": "https://bsky.app/profile/did:plc:6dqwcno63e7jsrgjj3rdcbtm/post/3n5zzxshmkc2t",
+      "record": {
+        "$type": "app.bsky.feed.post",
+        "createdAt": "2027-01-01T10:55:47.990Z",
+        "langs": [
+          "ja"
+        ],
+        "text": "新幹線での輪行は初めてだったけれど大きな問題なくできてよかった。ディレイラーがない側に倒せば上の棚にも乗るがサドル部分が棚からはみ出して若干不安。大人しく荷物置き場に置くか可能なら特大荷物スペースを予約するのが吉。"
+      }
+    },
+    {
+      "uri": "at://did:plc:6dqwcno63e7jsrgjj3rdcbtm/app.bsky.feed.post/3n5zz3r4rkc2k",
+      "cid": "bafyreic7ysopqxpfbzvgvj5vh55lphrpe54wimfkazknc3tsp3cdoflj24",
+      "url": "https://bsky.app/profile/did:plc:6dqwcno63e7jsrgjj3rdcbtm/post/3n5zz3r4rkc2k",
+      "record": {
+        "$type": "app.bsky.feed.post",
+        "createdAt": "2027-01-01T10:40:07.060Z",
+        "embed": {
+          "$type": "app.bsky.embed.images",
+          "images": [
+            {
+              "alt": "",
+              "aspectRatio": {
+                "height": 4000,
+                "width": 3000
+              },
+              "image": {
+                "$type": "blob",
+                "ref": {
+                  "$link": "bafkreidmr5d3io3w5o4egu74vycz6ktsphuz5vpsuhocqeztv7okck7tb4"
+                },
+                "mimeType": "image/jpeg",
+                "size": 1985632
+              }
+            }
+          ]
+        },
+        "langs": [
+          "en"
+        ],
+        "text": "帰るゾイ"
+      },
+      "embed": {
+        "images": [
+          {
+            "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:6dqwcno63e7jsrgjj3rdcbtm/bafkreidmr5d3io3w5o4egu74vycz6ktsphuz5vpsuhocqeztv7okck7tb4",
+            "fullsize": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:6dqwcno63e7jsrgjj3rdcbtm/bafkreidmr5d3io3w5o4egu74vycz6ktsphuz5vpsuhocqeztv7okck7tb4",
+            "alt": "",
+            "aspectRatio": {
+              "height": 4000,
+              "width": 3000
+            }
+          }
+        ],
+        "$type": "app.bsky.embed.images#view"
+      }
+    },
     {
       "uri": "at://did:plc:6dqwcno63e7jsrgjj3rdcbtm/app.bsky.feed.post/3n5zby3x57s2k",
       "cid": "bafyreidgubfy7alkrb76fvdwfbz6zlyk2hh6w5xump63vbfgdlmsi6gngi",
